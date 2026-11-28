@@ -19,7 +19,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 ### Projetos em destaque
 
-> Cada projeto é ponta a ponta, com dados reais, avaliação séria e README em formato de relatório. Os dois últimos, sem link, estão em construção.
+> Cada projeto é ponta a ponta, com dados reais, avaliação séria e README em formato de relatório. O último, sem link, está em construção.
 
 | Projeto | Área | Destaques |
 |---|---|---|
