@@ -39,6 +39,10 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 [**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/): infraestrutura aberta para modelar barreiras nas calçadas e calcular rotas a pé adaptadas a cada pessoa, com grafo pedonal, fusão de evidências com incerteza explícita e roteamento multicritério sobre dados reais (Project Sidewalk, OpenStreetMap, GeoSampa), começando por São Paulo. Desenvolvimento de **jan a dez de 2029**, depois do Veritas.
 
+[**Project Argus**](https://github.com/YUCAVALCANTE/project-argus) · [página](https://yucavalcante.com/project-argus/): infraestrutura aberta para analisar compras públicas com dados oficiais (PNCP, Compras.gov.br), com resolução de entidades, matching semântico de itens comparáveis, preço de referência com estatística robusta e pacotes de evidência para revisão humana, sem acusar ninguém por algoritmo. Desenvolvimento de **jan a dez de 2030**, depois do Horizon.
+
+[**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/): infraestrutura aberta para antecipar cheias em bacias brasileiras, com fusão de dados de chuva e vazão, topologia fluvial, modelos hidrológicos híbridos (LSTM, MC-LSTM) e previsão probabilística sobre dados reais (CAMELS-BR, ANA, Cemaden). Desenvolvimento de **jan a dez de 2031**, depois do Argus.
+
 ### Estudos e artigos
 
 - [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) — receita de bagagem extra com Pandas e ML; comparação SHAP vs. LIME
