@@ -37,6 +37,8 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 [**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/): infraestrutura aberta para rastrear como retratações e correções se propagam pela literatura científica, com grafo temporal de evidências, NLP de contextos de citação, fila de revisão auditável e RAG verificável sobre dados reais (Retraction Watch, OpenAlex, Europe PMC). Desenvolvimento de **jan a dez de 2028**, depois do Daedalus.
 
+[**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/): infraestrutura aberta para modelar barreiras nas calçadas e calcular rotas a pé adaptadas a cada pessoa, com grafo pedonal, fusão de evidências com incerteza explícita e roteamento multicritério sobre dados reais (Project Sidewalk, OpenStreetMap, GeoSampa), começando por São Paulo. Desenvolvimento de **jan a dez de 2029**, depois do Veritas.
+
 ### Estudos e artigos
 
 - [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) — receita de bagagem extra com Pandas e ML; comparação SHAP vs. LIME
