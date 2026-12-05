@@ -35,6 +35,8 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 [**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/): infraestrutura aberta para reconstruir, prever e simular a propagação de atrasos na aviação comercial, com grafos temporais, regras matemáticas de propagação, machine learning (de XGBoost a GNN) e simulação de eventos discretos sobre dados reais do BTS e da ANAC. Proposta, arquitetura, ADRs e roadmap já publicados; desenvolvimento de **jan a dez de 2027**, em 9 releases com critério de aceite.
 
+[**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/): infraestrutura aberta para rastrear como retratações e correções se propagam pela literatura científica, com grafo temporal de evidências, NLP de contextos de citação, fila de revisão auditável e RAG verificável sobre dados reais (Retraction Watch, OpenAlex, Europe PMC). Desenvolvimento de **jan a dez de 2028**, depois do Daedalus.
+
 ### Estudos e artigos
 
 - [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) — receita de bagagem extra com Pandas e ML; comparação SHAP vs. LIME
