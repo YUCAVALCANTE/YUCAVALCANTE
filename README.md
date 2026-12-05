@@ -31,6 +31,10 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 | [**Comércio exterior brasileiro até 2030**](https://github.com/YUCAVALCANTE/comercio-exterior-brasileiro) · [painel](https://yucavalcante.com/comercio-exterior-brasileiro/) · [aeroportos](https://yucavalcante.com/comercio-exterior-brasileiro/?visao=aeroportos) | Séries temporais e Engenharia de Dados | Comex Stat desde 1997 · ingênuo sazonal vs. Holt-Winters vs. log-linear em validação temporal · faixas empíricas até 2030 · DuckDB + dbt · Streamlit |
 | **Previsão com dados externos** | Deep Learning | PyTorch · LSTM e Transformer temporal vs. modelos clássicos · validação temporal · intervalos de incerteza |
 
+### Open source · em planejamento
+
+[**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/): infraestrutura aberta para reconstruir, prever e simular a propagação de atrasos na aviação comercial, com grafos temporais, regras matemáticas de propagação, machine learning (de XGBoost a GNN) e simulação de eventos discretos sobre dados reais do BTS e da ANAC. Proposta, arquitetura, ADRs e roadmap já publicados; desenvolvimento de **jan a dez de 2027**, em 9 releases com critério de aceite.
+
 ### Estudos e artigos
 
 - [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) — receita de bagagem extra com Pandas e ML; comparação SHAP vs. LIME
