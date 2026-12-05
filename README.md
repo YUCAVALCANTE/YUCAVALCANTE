@@ -43,6 +43,8 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 [**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/): infraestrutura aberta para antecipar cheias em bacias brasileiras, com fusão de dados de chuva e vazão, topologia fluvial, modelos hidrológicos híbridos (LSTM, MC-LSTM) e previsão probabilística sobre dados reais (CAMELS-BR, ANA, Cemaden). Desenvolvimento de **jan a dez de 2031**, depois do Argus.
 
+[**Open Data Engineering Toolkit**](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit): dez pacotes Python pequenos e independentes para problemas reais de dados, um por quinzena de dez/2026 a mai/2027, cada um com repositório, testes e publicação próprios no PyPI. O primeiro, [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa), valida CPF e CNPJ (inclusive o alfanumérico) offline e está em desenvolvimento, com v0.1 prevista para 20/12/2026.
+
 ### Estudos e artigos
 
 - [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) — receita de bagagem extra com Pandas e ML; comparação SHAP vs. LIME
