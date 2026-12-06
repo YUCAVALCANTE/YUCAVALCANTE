@@ -34,7 +34,7 @@ def banner(c: dict) -> str:
   <image href="data:image/jpeg;base64,{b64}" x="746" y="274" width="120" height="120" clip-path="url(#cf)" filter="url(#pb)" preserveAspectRatio="xMidYMid slice"/>'''
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Yury Cavalcante">
   <rect width="1200" height="420" fill="{c['papel']}"/>
-  <text x="64" y="92" font-family="{FONTE}" font-size="14" letter-spacing="4" fill="{c['muted']}">PORTFÓLIO · 2007 — 2026</text>
+  <text x="64" y="92" font-family="{FONTE}" font-size="14" letter-spacing="4" fill="{c['muted']}">KEEP MOVING FORWARD · 2007 — 2026</text>
   <text x="60" y="190" font-family="{FONTE}" font-size="92" font-weight="700" letter-spacing="-3" fill="{c['tinta']}">Yury</text>
   <text x="60" y="284" font-family="{FONTE}" font-size="92" font-weight="700" letter-spacing="-3" fill="{c['tinta']}">Cavalcante</text>
   <text x="64" y="336" font-family="{FONTE}" font-size="15" font-weight="700" letter-spacing="4" fill="{c['tinta']}">DADOS · NEGÓCIOS · TECNOLOGIA</text>

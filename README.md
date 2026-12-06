@@ -1,7 +1,7 @@
 <a href="https://yucavalcante.com">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
-  <img src="assets/banner-claro.svg" alt="Yury Cavalcante · Portfólio 2007–2026 · Dados, negócios e tecnologia" width="100%">
+  <img src="assets/banner-claro.svg" alt="Yury Cavalcante · Keep moving forward · 2007–2026 · Dados, negócios e tecnologia" width="100%">
 </picture>
 </a>
 
@@ -123,3 +123,5 @@ Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e crit
 ![DuckDB](https://img.shields.io/badge/DuckDB-151515?style=flat&logo=duckdb&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-151515?style=flat&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-151515?style=flat&logo=powerbi&logoColor=white)
+
+<p align="center"><b>Keep moving forward.</b></p>
