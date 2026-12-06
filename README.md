@@ -31,28 +31,45 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 | [**Comércio exterior brasileiro até 2030**](https://github.com/YUCAVALCANTE/comercio-exterior-brasileiro) · [painel](https://yucavalcante.com/comercio-exterior-brasileiro/) · [aeroportos](https://yucavalcante.com/comercio-exterior-brasileiro/?visao=aeroportos) | Séries temporais e Engenharia de Dados | Comex Stat desde 1997 · ingênuo sazonal vs. Holt-Winters vs. log-linear em validação temporal · faixas empíricas até 2030 · DuckDB + dbt · Streamlit |
 | **Previsão com dados externos** | Deep Learning | PyTorch · LSTM e Transformer temporal vs. modelos clássicos · validação temporal · intervalos de incerteza |
 
-### Open source · em planejamento
+### Open source
 
-[**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/): infraestrutura aberta para reconstruir, prever e simular a propagação de atrasos na aviação comercial, com grafos temporais, regras matemáticas de propagação, machine learning (de XGBoost a GNN) e simulação de eventos discretos sobre dados reais do BTS e da ANAC. Proposta, arquitetura, ADRs e roadmap já publicados; desenvolvimento de **jan a jun de 2027**, em 9 releases com critério de aceite.
+Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-[**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/): infraestrutura aberta para rastrear como retratações e correções se propagam pela literatura científica, com grafo temporal de evidências, NLP de contextos de citação, fila de revisão auditável e RAG verificável sobre dados reais (Retraction Watch, OpenAlex, Europe PMC). Desenvolvimento de **jul a dez de 2027**, depois do Daedalus.
+**Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
-[**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/): infraestrutura aberta para modelar barreiras nas calçadas e calcular rotas a pé adaptadas a cada pessoa, com grafo pedonal, fusão de evidências com incerteza explícita e roteamento multicritério sobre dados reais (Project Sidewalk, OpenStreetMap, GeoSampa), começando por São Paulo. Desenvolvimento de **jan a jun de 2028**, depois do Veritas.
+| Projeto | O que investiga | Período |
+|---|---|---|
+| [**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/) | Propagação de atrasos na aviação: grafos temporais, ML (XGBoost a GNN) e simulação sobre BTS e ANAC | jan–jun 2027 |
+| [**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/) | Como retratações se propagam na literatura científica: grafo de evidências, NLP de citações e RAG verificável | jul–dez 2027 |
+| [**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/) | Rotas a pé adaptadas a cada pessoa: grafo pedonal, barreiras nas calçadas e roteamento multicritério (São Paulo) | jan–jun 2028 |
+| [**Project Argus**](https://github.com/YUCAVALCANTE/project-argus) · [página](https://yucavalcante.com/project-argus/) | Compras públicas (PNCP): resolução de entidades, itens comparáveis e preço de referência com evidência para revisão humana | jul–dez 2028 |
+| [**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/) | Previsão de cheias em bacias brasileiras: topologia fluvial, LSTM/MC-LSTM e previsão probabilística | jan–jun 2029 |
 
-[**Project Argus**](https://github.com/YUCAVALCANTE/project-argus) · [página](https://yucavalcante.com/project-argus/): infraestrutura aberta para analisar compras públicas com dados oficiais (PNCP, Compras.gov.br), com resolução de entidades, matching semântico de itens comparáveis, preço de referência com estatística robusta e pacotes de evidência para revisão humana, sem acusar ninguém por algoritmo. Desenvolvimento de **jul a dez de 2028**, depois do Horizon.
+**[Open Data Engineering Toolkit](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit)** · dez pacotes Python pequenos, um a cada uma ou duas semanas (dez/2026 a abr/2027), cada um com testes e publicação própria no PyPI. O primeiro já saiu: [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) valida CPF e CNPJ, inclusive o alfanumérico, em lote (CSV e Parquet), com scanner de código e auditoria de migração · [PyPI](https://pypi.org/project/ode-alfa/) v0.3.0.
 
-[**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/): infraestrutura aberta para antecipar cheias em bacias brasileiras, com fusão de dados de chuva e vazão, topologia fluvial, modelos hidrológicos híbridos (LSTM, MC-LSTM) e previsão probabilística sobre dados reais (CAMELS-BR, ANA, Cemaden). Desenvolvimento de **jan a jun de 2029**, depois do Argus.
+**[Technology for Human Autonomy](https://github.com/YUCAVALCANTE/technology-for-human-autonomy)** · dez projetos para ampliar autonomia e acesso a serviços, com execução local, privacidade por padrão e teste com pessoas
 
-[**Open Data Engineering Toolkit**](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit): dez pacotes Python pequenos e independentes para problemas reais de dados, um a cada uma ou duas semanas de dez/2026 a abr/2027, cada um com repositório, testes e publicação próprios no PyPI. O primeiro, [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa), valida CPF e CNPJ (inclusive o alfanumérico) offline, em lote (CSV e Parquet), com scanner de código e auditoria de migração, e já está no [PyPI](https://pypi.org/project/ode-alfa/) (v0.3.0).
-
-[**Technology for Human Autonomy**](https://github.com/YUCAVALCANTE/technology-for-human-autonomy): dez projetos open source para ampliar autonomia e acesso a serviços, entre cinco pacotes (gráficos e documentos acessíveis, linguagem simples, proteção de dados pessoais, segurança do consumidor) e cinco plataformas (direitos, medicamentos, carreira, conhecimento offline e análise de dados assistiva). Execução local, privacidade por padrão e teste com pessoas; pacotes de abr a mai/2027 e plataformas de jun/2027 a jul/2028.
+| Projeto | Tipo | O que resolve | Início |
+|---|---|---|---|
+| **Iris** · `ode-iris` | pacote | Gráficos e tabelas navegáveis por teclado e leitor de tela, com resumo estatístico exato | abr/2027 |
+| **Lucid** · `ode-lucid` | pacote | Audita PDFs e DOCX e gera HTML acessível sem perder a origem nem esconder lacunas | abr/2027 |
+| **Clara** · `ode-clara` | pacote | Mede a complexidade de textos públicos e confere se a revisão preservou fatos e prazos | mai/2027 |
+| **Veil** · `ode-veil` | pacote | Detecta e reduz a exposição acidental de dados pessoais em arquivos e textos, localmente | mai/2027 |
+| **Sentinel** · `ode-sentinel` | pacote | Cruza produto e lote com recalls e alertas oficiais, indicando a data de atualização | mai/2027 |
+| **Civitas** · `project-civitas` | plataforma | Ajuda cidadãos a localizar direitos e serviços públicos com regras versionadas e revisadas | mai/2027 |
+| **Asclepius** · `project-asclepius` | plataforma | Informação oficial sobre acesso a medicamentos: apresentações, programas e preços | ago/2027 |
+| **Atlas Human** · `project-atlas-human` | plataforma | Caminhos de aprendizagem entre ocupações a partir de competências, com explicações | nov/2027 |
+| **Prometheus** · `project-prometheus` | plataforma | Conhecimento e exercícios num servidor local que funciona sem internet | jan/2028 |
+| **Athena** · `project-athena` | plataforma | Assistente local para profissionais com deficiência analisarem dados com autonomia | mai/2028 |
 
 ### Estudos e artigos
 
-- [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) — receita de bagagem extra com Pandas e ML; comparação SHAP vs. LIME
-- [**ML_Studies**](https://github.com/YUCAVALCANTE/ML_Studies) — fundamentos de ML: árvores, SVM, KNN, PCA, clusterização, detecção de anomalias, viés-variância
-- [**Tutorials_Linkedin**](https://github.com/YUCAVALCANTE/Tutorials_Linkedin) — código dos artigos: *Previsão Não É Magia*, árvores de decisão do zero com Polars, previsão de atrasos de voos
-- [**DATAVIZ_MATPLOTLIB**](https://github.com/YUCAVALCANTE/DATAVIZ_MATPLOTLIB) — *Matplotlib em Foco: A Arte da Visualização de Dados com Python*
+| Repositório | Tipo | Conteúdo |
+|---|---|---|
+| [**ML_Studies**](https://github.com/YUCAVALCANTE/ML_Studies) | Estudos | Fundamentos de ML: árvores, SVM, KNN, PCA, clusterização, detecção de anomalias e viés-variância |
+| [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) | Estudo de caso | Receita de bagagem extra com Pandas e ML · interpretabilidade com SHAP vs. LIME |
+| [**Tutorials_Linkedin**](https://github.com/YUCAVALCANTE/Tutorials_Linkedin) | Código de artigos | *Previsão Não É Magia* · árvores de decisão do zero com Polars · previsão de atrasos de voos |
+| [**DATAVIZ_MATPLOTLIB**](https://github.com/YUCAVALCANTE/DATAVIZ_MATPLOTLIB) | Código de artigo | *Matplotlib em Foco: A Arte da Visualização de Dados com Python* |
 
 ### Stack
 
