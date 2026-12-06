@@ -123,5 +123,15 @@ Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e crit
 ![DuckDB](https://img.shields.io/badge/DuckDB-151515?style=flat&logo=duckdb&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-151515?style=flat&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-151515?style=flat&logo=powerbi&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-151515?style=flat&logo=dbt&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-151515?style=flat&logo=snowflake&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-151515?style=flat&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-151515?style=flat&logo=microsoftexcel&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-151515?style=flat)
+![Streamlit](https://img.shields.io/badge/Streamlit-151515?style=flat&logo=streamlit&logoColor=white)
+![Pyodide](https://img.shields.io/badge/Pyodide-151515?style=flat&logo=webassembly&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-151515?style=flat&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-151515?style=flat&logo=githubactions&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-151515?style=flat&logo=pypi&logoColor=white)
 
 <p align="center"><b>Keep moving forward.</b></p>
