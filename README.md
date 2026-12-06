@@ -66,6 +66,7 @@ Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e crit
 
 | Repositório | Tipo | Conteúdo |
 |---|---|---|
+| [**mestrado-projetos-financeiros**](https://github.com/YUCAVALCANTE/mestrado-projetos-financeiros) · [página](https://yucavalcante.com/mestrado-projetos-financeiros/) | Dissertação de mestrado (nota 10) | Previsão de câmbio para Brasil, México e Índia, 50 mil simulações de Monte Carlo e o critério FDR para aprovar projetos em mercados emergentes · reproduzida em Python, tabela por tabela |
 | [**ML_Studies**](https://github.com/YUCAVALCANTE/ML_Studies) | Estudos | Fundamentos de ML: árvores, SVM, KNN, PCA, clusterização, detecção de anomalias e viés-variância |
 | [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) | Estudo de caso | Receita de bagagem extra com Pandas e ML · interpretabilidade com SHAP vs. LIME |
 | [**Tutorials_Linkedin**](https://github.com/YUCAVALCANTE/Tutorials_Linkedin) | Código de artigos | *Previsão Não É Magia* · árvores de decisão do zero com Polars · previsão de atrasos de voos |
