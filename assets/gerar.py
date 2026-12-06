@@ -7,7 +7,7 @@ import base64
 import pathlib
 
 AQUI = pathlib.Path(__file__).parent
-FOTO = pathlib.Path("D:/claude/site/img/yury-240.jpg")
+FOTO = AQUI.resolve().parents[1] / "site" / "img" / "yury-240.jpg"
 FONTE = "'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 TEMAS = {
     "claro": dict(papel="#f1ede4", tinta="#151515", muted="#66635c", fio="#d6cfbf", red="#cf2a15", sage="#8fa39a", ocre="#e3a21a"),
