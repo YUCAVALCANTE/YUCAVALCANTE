@@ -94,6 +94,8 @@ Three lines of work, open from day one: proposal, architecture, roadmap and acce
 | Project | What I did | Status |
 |---|---|---|
 | [**wacrew**](https://github.com/sumioshi/wacrew) · [#152](https://github.com/sumioshi/wacrew/pull/152) | Open-source WhatsApp customer-service automation. Made chat images accessible: alt text from the caption, a link to the original file and visible keyboard focus, with 11 tests | merged and deployed · Dec 2026 |
+| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20) | Open platform for technical-interview practice. The exercise library now shows each algorithms problem’s difficulty beside its topic, checked across all 30 labels, on mobile and by keyboard | merged · Dec 2026 |
+| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) | Each exercise page now has its own browser-tab title, generated from the catalog, so learners can tell open exercises apart. Checked across all 32 exercises | merged · Dec 2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-04-escuro.svg">

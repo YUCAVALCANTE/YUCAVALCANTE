@@ -94,6 +94,8 @@ Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e crit
 | Projeto | O que fiz | Status |
 |---|---|---|
 | [**wacrew**](https://github.com/sumioshi/wacrew) · [#152](https://github.com/sumioshi/wacrew/pull/152) | Automação open source de atendimento no WhatsApp. Imagens do chat ficaram acessíveis: texto alternativo a partir da legenda, link para o arquivo original e foco visível pelo teclado, com 11 testes | aceito e publicado · dez/2026 |
+| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20) | Plataforma aberta de preparação para entrevistas técnicas. A biblioteca de exercícios passou a mostrar a dificuldade de cada problema de algoritmos ao lado do tema, conferida nos 30 rótulos, no celular e pelo teclado | aceito · dez/2026 |
+| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) | Cada página de exercício ganhou um título próprio na aba do navegador, gerado a partir do catálogo, para o estudante distinguir os exercícios abertos. Conferido nos 32 exercícios | aceito · dez/2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-04-escuro.svg">
