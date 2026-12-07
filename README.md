@@ -87,6 +87,12 @@ Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e crit
 | **Prometheus** · `project-prometheus` | plataforma | Conhecimento e exercícios num servidor local que funciona sem internet | jan/2028 |
 | **Athena** · `project-athena` | plataforma | Assistente local para profissionais com deficiência analisarem dados com autonomia | mai/2028 |
 
+**Contribuições em projetos de outras pessoas** · correções revisadas e aceitas por quem mantém cada projeto · [todas as aceitas](https://github.com/search?q=is%3Apr+author%3AYUCAVALCANTE+is%3Amerged+-user%3AYUCAVALCANTE&type=pullrequests)
+
+| Projeto | O que fiz | Status |
+|---|---|---|
+| [**wacrew**](https://github.com/sumioshi/wacrew) · [#152](https://github.com/sumioshi/wacrew/pull/152) | Automação open source de atendimento no WhatsApp. Imagens do chat ficaram acessíveis: texto alternativo a partir da legenda, link para o arquivo original e foco visível pelo teclado, com 11 testes | aceito e publicado · dez/2026 |
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-04-escuro.svg">
   <img src="assets/secao-04-claro.svg" alt="04" width="100%">
