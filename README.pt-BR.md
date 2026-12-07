@@ -1,0 +1,145 @@
+<a href="https://yucavalcante.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro-pt.svg">
+  <img src="assets/banner-claro-pt.svg" alt="Yury Cavalcante · Keep moving forward · 2007–2026 · Dados, negócios e tecnologia" width="100%">
+</picture>
+</a>
+
+<!-- Yury Cavalcante -->
+<p align="right"><a href="README.md">Read in English</a></p>
+
+<p align="center">
+  <b>Data Science · Machine Learning · Deep Learning · Visão Computacional · LLMs</b><br>
+  Mestre em Gestão de Projetos · Especialista em Data Science e Business Intelligence
+</p>
+
+<p align="center">
+  <a href="https://yucavalcante.com"><img src="https://img.shields.io/badge/Portf%C3%B3lio-yucavalcante.com-cf2a15?style=flat"></a>
+  <a href="https://www.linkedin.com/in/yucavalcante/"><img src="https://img.shields.io/badge/LinkedIn-yucavalcante-151515?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/secao-01-escuro.svg">
+  <img src="assets/secao-01-claro.svg" alt="01" width="100%">
+</picture>
+
+### Sobre mim
+
+Trabalho na interseção entre **gestão e ciência de dados**: transformar dados públicos e de negócio em modelos que respondem perguntas reais — com avaliação rigorosa, explicabilidade e código pronto para produção.
+
+Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante) e sobre ML, visualização e previsão no [LinkedIn](https://www.linkedin.com/in/yucavalcante/). Todo artigo tem o código aberto aqui, e os projetos mais recentes rodam direto no navegador.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/secao-02-escuro.svg">
+  <img src="assets/secao-02-claro.svg" alt="02" width="100%">
+</picture>
+
+### Projetos em destaque
+
+> Cada projeto é ponta a ponta, com dados reais, avaliação séria e README em formato de relatório. O último, sem link, está em construção.
+
+| Projeto | Área | Destaques |
+|---|---|---|
+| [**Atrasos de voos no Brasil**](https://github.com/YUCAVALCANTE/atrasos-voos-brasil) · [dashboard](https://yucavalcante.com/voos/) | Machine Learning | 2,5 mi de voos da ANAC · validação temporal · LightGBM vs. baselines (AUC 0,73) · SHAP · MLflow · API FastAPI · Docker · CI |
+| [**Como uma IA enxerga um jogo e decide onde clicar**](https://github.com/YUCAVALCANTE/agente-revoada) · [demo](https://yucavalcante.com/agente-revoada/) | Visão computacional | Jogo original como gerador de dados rotulados · YOLOv8 COCO vs. treinado no jogo (o COCO chama as aves de "kite") · políticas de mira sob latência · ONNX no navegador com Web Worker · testes e CI |
+| [**Carros que ninguém projetou: algoritmos genéticos**](https://github.com/YUCAVALCANTE/algoritmos-geneticos) · [demo](https://yucavalcante.com/algoritmos-geneticos/) | Otimização / Algoritmos genéticos | Carros 2D evoluindo ao vivo no navegador · física determinística (mesmo resultado no Node e no navegador) · aptidão mal formulada (reward hacking) · diversidade e elitismo · generalização para pistas novas · AG vs. busca aleatória e hill climbing · testes e CI |
+| [**LLMs não pensam em palavras**](https://github.com/YUCAVALCANTE/llm-por-dentro) · [demo](https://yucavalcante.com/llm-por-dentro/) | Modelos de linguagem / NLP | GPT-2 português rodando no navegador (Transformers.js + ONNX) · tokens, vetores, atenção e próximo token ao vivo · sentidos de "banco" camada a camada · custo em tokens PT × EN · atenção × atribuição · testes e CI |
+| [**RAG na prática: com e sem RAG**](https://github.com/YUCAVALCANTE/rag-na-pratica) · [demo](https://yucavalcante.com/rag-na-pratica/) | LLMs / RAG | Mesmo modelo com e sem RAG em 176 perguntas (SQuAD, Kaggle): acerto de 7% para 58% · BM25 × embeddings × híbrida + reranker (recall@3 de 93%) · portão de relevância (recusa correta fora da base de 12% para 92%) · quando não usar RAG (contagem: 0% × 100%) · testes e CI |
+| [**Comércio exterior brasileiro até 2030**](https://github.com/YUCAVALCANTE/comercio-exterior-brasileiro) · [painel](https://yucavalcante.com/comercio-exterior-brasileiro/) · [aeroportos](https://yucavalcante.com/comercio-exterior-brasileiro/?visao=aeroportos) | Séries temporais e Engenharia de Dados | Comex Stat desde 1997 · ingênuo sazonal vs. Holt-Winters vs. log-linear em validação temporal · faixas empíricas até 2030 · DuckDB + dbt · Streamlit |
+| **Previsão com dados externos** | Deep Learning | PyTorch · LSTM e Transformer temporal vs. modelos clássicos · validação temporal · intervalos de incerteza |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/secao-03-escuro.svg">
+  <img src="assets/secao-03-claro.svg" alt="03" width="100%">
+</picture>
+
+### Open source
+
+Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
+
+**Pesquisa aplicada** · cinco projetos maiores, seis meses cada
+
+| Projeto | O que investiga | Período |
+|---|---|---|
+| [**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/) | Propagação de atrasos na aviação: grafos temporais, ML (XGBoost a GNN) e simulação sobre BTS e ANAC | jan–jun 2027 |
+| [**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/) | Como retratações se propagam na literatura científica: grafo de evidências, NLP de citações e RAG verificável | jul–dez 2027 |
+| [**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/) | Rotas a pé adaptadas a cada pessoa: grafo pedonal, barreiras nas calçadas e roteamento multicritério (São Paulo) | jan–jun 2028 |
+| [**Project Argus**](https://github.com/YUCAVALCANTE/project-argus) · [página](https://yucavalcante.com/project-argus/) | Compras públicas (PNCP): resolução de entidades, itens comparáveis e preço de referência com evidência para revisão humana | jul–dez 2028 |
+| [**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/) | Previsão de cheias em bacias brasileiras: topologia fluvial, LSTM/MC-LSTM e previsão probabilística | jan–jun 2029 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pesquisa-escuro-pt.svg">
+  <img src="assets/pesquisa-claro-pt.svg" alt="Linha do tempo: Daedalus (jan–jun 2027), Veritas (jul–dez 2027), Horizon (jan–jun 2028), Argus (jul–dez 2028) e Gaia (jan–jun 2029)" width="100%">
+</picture>
+
+**[Open Data Engineering Toolkit](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit)** · dez pacotes Python pequenos, um a cada uma ou duas semanas (dez/2026 a abr/2027), cada um com testes e publicação própria no PyPI. O primeiro já saiu: [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) valida CPF e CNPJ, inclusive o alfanumérico, em lote (CSV e Parquet), com scanner de código e auditoria de migração · [PyPI](https://pypi.org/project/ode-alfa/) v0.3.0.
+
+**[Technology for Human Autonomy](https://github.com/YUCAVALCANTE/technology-for-human-autonomy)** · dez projetos para ampliar autonomia e acesso a serviços, com execução local, privacidade por padrão e teste com pessoas
+
+| Projeto | Tipo | O que resolve | Início |
+|---|---|---|---|
+| **Iris** · `ode-iris` | pacote | Gráficos e tabelas navegáveis por teclado e leitor de tela, com resumo estatístico exato | abr/2027 |
+| **Lucid** · `ode-lucid` | pacote | Audita PDFs e DOCX e gera HTML acessível sem perder a origem nem esconder lacunas | abr/2027 |
+| **Clara** · `ode-clara` | pacote | Mede a complexidade de textos públicos e confere se a revisão preservou fatos e prazos | mai/2027 |
+| **Veil** · `ode-veil` | pacote | Detecta e reduz a exposição acidental de dados pessoais em arquivos e textos, localmente | mai/2027 |
+| **Sentinel** · `ode-sentinel` | pacote | Cruza produto e lote com recalls e alertas oficiais, indicando a data de atualização | mai/2027 |
+| **Civitas** · `project-civitas` | plataforma | Ajuda cidadãos a localizar direitos e serviços públicos com regras versionadas e revisadas | mai/2027 |
+| **Asclepius** · `project-asclepius` | plataforma | Informação oficial sobre acesso a medicamentos: apresentações, programas e preços | ago/2027 |
+| **Atlas Human** · `project-atlas-human` | plataforma | Caminhos de aprendizagem entre ocupações a partir de competências, com explicações | nov/2027 |
+| **Prometheus** · `project-prometheus` | plataforma | Conhecimento e exercícios num servidor local que funciona sem internet | jan/2028 |
+| **Athena** · `project-athena` | plataforma | Assistente local para profissionais com deficiência analisarem dados com autonomia | mai/2028 |
+
+**Contribuições em projetos de outras pessoas** · correções revisadas e aceitas por quem mantém cada projeto · [todas as aceitas](https://github.com/search?q=is%3Apr+author%3AYUCAVALCANTE+is%3Amerged+-user%3AYUCAVALCANTE&type=pullrequests)
+
+| Projeto | O que fiz | Status |
+|---|---|---|
+| [**wacrew**](https://github.com/sumioshi/wacrew) · [#152](https://github.com/sumioshi/wacrew/pull/152) | Automação open source de atendimento no WhatsApp. Imagens do chat ficaram acessíveis: texto alternativo a partir da legenda, link para o arquivo original e foco visível pelo teclado, com 11 testes | aceito e publicado · dez/2026 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/secao-04-escuro.svg">
+  <img src="assets/secao-04-claro.svg" alt="04" width="100%">
+</picture>
+
+### Estudos e artigos
+
+| Repositório | Tipo | Conteúdo |
+|---|---|---|
+| [**mestrado-projetos-financeiros**](https://github.com/YUCAVALCANTE/mestrado-projetos-financeiros) · [página](https://yucavalcante.com/mestrado-projetos-financeiros/) | Dissertação de mestrado (nota 10) | Previsão de câmbio para Brasil, México e Índia, 50 mil simulações de Monte Carlo e o critério FDR para aprovar projetos em mercados emergentes · reproduzida em Python, tabela por tabela |
+| [**ML_Studies**](https://github.com/YUCAVALCANTE/ML_Studies) | Estudos | Fundamentos de ML: árvores, SVM, KNN, PCA, clusterização, detecção de anomalias e viés-variância |
+| [**Case_Study**](https://github.com/YUCAVALCANTE/Case_Study) | Estudo de caso | Receita de bagagem extra com Pandas e ML · interpretabilidade com SHAP vs. LIME |
+| [**Tutorials_Linkedin**](https://github.com/YUCAVALCANTE/Tutorials_Linkedin) | Código de artigos | *Previsão Não É Magia* · árvores de decisão do zero com Polars · previsão de atrasos de voos |
+| [**DATAVIZ_MATPLOTLIB**](https://github.com/YUCAVALCANTE/DATAVIZ_MATPLOTLIB) | Código de artigo | *Matplotlib em Foco: A Arte da Visualização de Dados com Python* |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/secao-05-escuro.svg">
+  <img src="assets/secao-05-claro.svg" alt="05" width="100%">
+</picture>
+
+### Stack
+
+![Python](https://img.shields.io/badge/Python-151515?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-151515?style=flat&logo=pandas&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-151515?style=flat&logo=polars&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-151515?style=flat&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-151515?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-151515?style=flat&logo=huggingface&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-151515?style=flat&logo=onnx&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=flat&logo=javascript&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-151515?style=flat&logo=mlflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-151515?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-151515?style=flat&logo=docker&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-151515?style=flat&logo=duckdb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-151515?style=flat&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-151515?style=flat&logo=powerbi&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-151515?style=flat&logo=dbt&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-151515?style=flat&logo=snowflake&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-151515?style=flat&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-151515?style=flat&logo=microsoftexcel&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-151515?style=flat)
+![Streamlit](https://img.shields.io/badge/Streamlit-151515?style=flat&logo=streamlit&logoColor=white)
+![Pyodide](https://img.shields.io/badge/Pyodide-151515?style=flat&logo=webassembly&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-151515?style=flat&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-151515?style=flat&logo=githubactions&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-151515?style=flat&logo=pypi&logoColor=white)
+
+<p align="center"><b>Keep moving forward.</b></p>

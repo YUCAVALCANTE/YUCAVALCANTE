@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="Linha do tempo da pesquisa aplicada, 2027 a 2029">
+  <rect width="900" height="264" fill="#f1ede4" rx="4"/>
+  <line x1="40" y1="112" x2="860" y2="112" stroke="#8fa39a" stroke-width="2"/>
+  <g fill="#151515" transform="translate(800 14)"><circle cx="10" cy="7" r="4.2"/><path d="M5.2 13.5h9.6l.6 8 8.6-6 1.2 1.8-9.6 7.2.8 7.6h-2.6l-.9 28h-3.6L8.8 42l-.5 20H4.8l-.8-28H1.5z"/><path d="M15 9.5l17-7.5 1.4 3.2-17 7.4z"/></g>
+  <circle cx="90" cy="112" r="16" fill="#cf2a15"/>
+  <text x="90" y="158" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#151515">Daedalus</text>
+  <text x="90" y="180" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">aviação</text>
+  <text x="90" y="200" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#cf2a15">JAN–JUN 2027</text>
+  <circle cx="270" cy="112" r="21" fill="#cf2a15"/>
+  <text x="270" y="163" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#151515">Veritas</text>
+  <text x="270" y="185" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">ciência</text>
+  <text x="270" y="205" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#cf2a15">JUL–DEZ 2027</text>
+  <circle cx="450" cy="112" r="26" fill="#cf2a15"/>
+  <text x="450" y="168" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#151515">Horizon</text>
+  <text x="450" y="190" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">mobilidade</text>
+  <text x="450" y="210" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#cf2a15">JAN–JUN 2028</text>
+  <circle cx="630" cy="112" r="31" fill="#cf2a15"/>
+  <text x="630" y="173" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#151515">Argus</text>
+  <text x="630" y="195" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">compras públicas</text>
+  <text x="630" y="215" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#cf2a15">JUL–DEZ 2028</text>
+  <circle cx="810" cy="112" r="36" fill="#cf2a15"/>
+  <text x="810" y="178" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#151515">Gaia</text>
+  <text x="810" y="200" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">cheias</text>
+  <text x="810" y="220" text-anchor="middle" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#cf2a15">JAN–JUN 2029</text>
+</svg>

@@ -1,6 +1,7 @@
 """Gera as imagens SVG do README do perfil, na estética de yucavalcante.com (versões clara e escura).
 
 Uso: python assets/gerar.py   (lê a foto de ../site/img/yury-240.jpg, se existir)
+Gera as versões em inglês (padrão do README.md) e em português (sufixo -pt, para README.pt-BR.md).
 """
 
 import base64
@@ -21,7 +22,7 @@ def salvar(nome: str, svg: str) -> None:
     (AQUI / nome).write_text(svg, encoding="utf-8", newline="\n")
 
 
-def banner(c: dict) -> str:
+def banner(c: dict, lema: str) -> str:
     foto = ""
     if FOTO.exists():
         b64 = base64.b64encode(FOTO.read_bytes()).decode()
@@ -37,7 +38,7 @@ def banner(c: dict) -> str:
   <text x="64" y="92" font-family="{FONTE}" font-size="14" letter-spacing="4" fill="{c['muted']}">KEEP MOVING FORWARD · 2007 — 2026</text>
   <text x="60" y="190" font-family="{FONTE}" font-size="92" font-weight="700" letter-spacing="-3" fill="{c['tinta']}">Yury</text>
   <text x="60" y="284" font-family="{FONTE}" font-size="92" font-weight="700" letter-spacing="-3" fill="{c['tinta']}">Cavalcante</text>
-  <text x="64" y="336" font-family="{FONTE}" font-size="15" font-weight="700" letter-spacing="4" fill="{c['tinta']}">DADOS · NEGÓCIOS · TECNOLOGIA</text>
+  <text x="64" y="336" font-family="{FONTE}" font-size="15" font-weight="700" letter-spacing="4" fill="{c['tinta']}">{lema}</text>
   <path d="M600 404 H700 a50 50 0 0 0 50-50" fill="none" stroke="{c['sage']}" stroke-width="2"/>
   <circle cx="930" cy="240" r="150" fill="{c['red']}"/>
   <circle cx="1128" cy="52" r="7" fill="{c['ocre']}"/>
@@ -48,7 +49,7 @@ def banner(c: dict) -> str:
 
 
 def divisoria(n: int, c: dict) -> str:
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" role="img" aria-label="Seção {n:02d}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" role="img" aria-label="{n:02d}">
   <text x="0" y="24" font-family="{FONTE}" font-size="15" font-weight="700" letter-spacing="3" fill="{c['red']}">{n:02d}</text>
   <line x1="40" y1="19" x2="868" y2="19" stroke="{c['fio']}" stroke-width="1.5"/>
   <circle cx="884" cy="19" r="{5 + n * 1.6:.1f}" fill="{c['red']}"/>
@@ -56,22 +57,29 @@ def divisoria(n: int, c: dict) -> str:
 '''
 
 
-PESQUISA = [("Daedalus", "aviação", "jan–jun 2027"), ("Veritas", "ciência", "jul–dez 2027"),
-            ("Horizon", "mobilidade", "jan–jun 2028"), ("Argus", "compras públicas", "jul–dez 2028"),
-            ("Gaia", "cheias", "jan–jun 2029")]
+PESQUISA = {
+    "pt": [("Daedalus", "aviação", "jan–jun 2027"), ("Veritas", "ciência", "jul–dez 2027"),
+           ("Horizon", "mobilidade", "jan–jun 2028"), ("Argus", "compras públicas", "jul–dez 2028"),
+           ("Gaia", "cheias", "jan–jun 2029")],
+    "en": [("Daedalus", "aviation", "Jan–Jun 2027"), ("Veritas", "science", "Jul–Dec 2027"),
+           ("Horizon", "mobility", "Jan–Jun 2028"), ("Argus", "public procurement", "Jul–Dec 2028"),
+           ("Gaia", "floods", "Jan–Jun 2029")],
+}
+LEMA = {"pt": "DADOS · NEGÓCIOS · TECNOLOGIA", "en": "DATA · BUSINESS · TECHNOLOGY"}
+ROTULO = {"pt": "Linha do tempo da pesquisa aplicada, 2027 a 2029", "en": "Applied research timeline, 2027 to 2029"}
 
 
-def linha_pesquisa(c: dict) -> str:
+def linha_pesquisa(c: dict, lingua: str) -> str:
     x0, passo = 90, 180
     itens = []
-    for i, (nome, tema, per) in enumerate(PESQUISA):
+    for i, (nome, tema, per) in enumerate(PESQUISA[lingua]):
         x = x0 + i * passo
         r = 16 + i * 5
         itens.append(f'''  <circle cx="{x}" cy="112" r="{r}" fill="{c['red']}"/>
   <text x="{x}" y="{112 + r + 30}" text-anchor="middle" font-family="{FONTE}" font-size="17" font-weight="700" fill="{c['tinta']}">{nome}</text>
   <text x="{x}" y="{112 + r + 52}" text-anchor="middle" font-family="{FONTE}" font-size="13" fill="{c['muted']}">{tema}</text>
   <text x="{x}" y="{112 + r + 72}" text-anchor="middle" font-family="{FONTE}" font-size="12" letter-spacing="1.5" fill="{c['red']}">{per.upper()}</text>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="Linha do tempo da pesquisa aplicada, 2027 a 2029">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="{ROTULO[lingua]}">
   <rect width="900" height="264" fill="{c['papel']}" rx="4"/>
   <line x1="40" y1="112" x2="860" y2="112" stroke="{c['sage']}" stroke-width="2"/>
   <g fill="{c['tinta']}" transform="translate(800 14)">{LUNETA}</g>
@@ -81,8 +89,9 @@ def linha_pesquisa(c: dict) -> str:
 
 
 for tema, c in TEMAS.items():
-    salvar(f"banner-{tema}.svg", banner(c))
-    salvar(f"pesquisa-{tema}.svg", linha_pesquisa(c))
+    for lingua, sufixo in (("en", ""), ("pt", "-pt")):
+        salvar(f"banner-{tema}{sufixo}.svg", banner(c, LEMA[lingua]))
+        salvar(f"pesquisa-{tema}{sufixo}.svg", linha_pesquisa(c, lingua))
     for n in range(1, 6):
         salvar(f"secao-{n:02d}-{tema}.svg", divisoria(n, c))
 print("ok")
