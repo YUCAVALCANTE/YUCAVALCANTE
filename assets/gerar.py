@@ -14,8 +14,9 @@ TEMAS = {
     "claro": dict(papel="#f1ede4", tinta="#151515", muted="#66635c", fio="#d6cfbf", red="#cf2a15", sage="#8fa39a", ocre="#e3a21a"),
     "escuro": dict(papel="#161513", tinta="#f1ede4", muted="#a39e93", fio="#3a3833", red="#e0432a", sage="#6f8a7f", ocre="#e3a21a"),
 }
-LUNETA = ('<circle cx="10" cy="7" r="4.2"/><path d="M5.2 13.5h9.6l.6 8 8.6-6 1.2 1.8-9.6 7.2.8 7.6h-2.6l-.9 28h-3.6'
-          'L8.8 42l-.5 20H4.8l-.8-28H1.5z"/><path d="M15 9.5l17-7.5 1.4 3.2-17 7.4z"/>')
+LUNETA = (
+    '<circle cx="8" cy="7.5" r="4.3"/><path d="M3.8 13.8h8.6l1.3 20.4H2.4z"/><path d="M2.6 34H7l-.2 30H3.3z"/><path d="M9 34h4.4l-.7 30H9.2z"/><path d="M3.9 14.6l-2.6.9L-.2 32.1h2.5l1.4-12.4z"/><path d="M11.8 15.4l8.4-1.6.4 2.4-8.4 1.6z"/><path d="M18.4 15.8l11.5-9.3 1.9 2.4-11.6 9.1z"/><path d="M28.6 5.2l3.3-2.7 3.1 4.1-3.4 2.6z"/><path d="M17.2 16.6l1.4-1.1 1.1 1.4-1.4 1.1z"/><path d="M22.2 16.4h1.8L19.4 64h-1.7z"/><path d="M22.4 16.4h1.4l.2 47.6h-1.5z"/><path d="M22.4 16.4h1.8L30.4 64h-1.7z"/><circle cx="23.1" cy="15.4" r="1.6"/>'
+)  # pessoa ao lado de uma luneta num tripé
 
 
 def salvar(nome: str, svg: str) -> None:

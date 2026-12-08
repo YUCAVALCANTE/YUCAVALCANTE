@@ -8,7 +8,7 @@
   <circle cx="930" cy="240" r="150" fill="#e0432a"/>
   <circle cx="1128" cy="52" r="7" fill="#e3a21a"/>
   <ellipse cx="937" cy="90" rx="30" ry="3" fill="#f1ede4" opacity=".18"/>
-  <g transform="translate(920 28)" fill="#f1ede4"><circle cx="10" cy="7" r="4.2"/><path d="M5.2 13.5h9.6l.6 8 8.6-6 1.2 1.8-9.6 7.2.8 7.6h-2.6l-.9 28h-3.6L8.8 42l-.5 20H4.8l-.8-28H1.5z"/><path d="M15 9.5l17-7.5 1.4 3.2-17 7.4z"/></g>
+  <g transform="translate(920 28)" fill="#f1ede4"><circle cx="8" cy="7.5" r="4.3"/><path d="M3.8 13.8h8.6l1.3 20.4H2.4z"/><path d="M2.6 34H7l-.2 30H3.3z"/><path d="M9 34h4.4l-.7 30H9.2z"/><path d="M3.9 14.6l-2.6.9L-.2 32.1h2.5l1.4-12.4z"/><path d="M11.8 15.4l8.4-1.6.4 2.4-8.4 1.6z"/><path d="M18.4 15.8l11.5-9.3 1.9 2.4-11.6 9.1z"/><path d="M28.6 5.2l3.3-2.7 3.1 4.1-3.4 2.6z"/><path d="M17.2 16.6l1.4-1.1 1.1 1.4-1.4 1.1z"/><path d="M22.2 16.4h1.8L19.4 64h-1.7z"/><path d="M22.4 16.4h1.4l.2 47.6h-1.5z"/><path d="M22.4 16.4h1.8L30.4 64h-1.7z"/><circle cx="23.1" cy="15.4" r="1.6"/></g>
   <defs>
     <clipPath id="cf"><circle cx="806" cy="334" r="60"/></clipPath>
     <filter id="pb"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="1.08" intercept="-.04"/><feFuncG type="linear" slope="1.08" intercept="-.04"/><feFuncB type="linear" slope="1.08" intercept="-.04"/></feComponentTransfer></filter>
