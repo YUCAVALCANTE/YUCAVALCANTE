@@ -72,17 +72,17 @@ Three lines of work, open from day one: proposal, architecture, roadmap and acce
   <img src="assets/pesquisa-claro.svg" alt="Timeline: Daedalus (Jan–Jun 2027), Veritas (Jul–Dec 2027), Horizon (Jan–Jun 2028), Argus (Jul–Dec 2028) and Gaia (Jan–Jun 2029)" width="100%">
 </picture>
 
-**[Open Data Engineering Toolkit](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit)** · ten small Python packages, one every one or two weeks (Dec 2026 to Apr 2027), each with its own tests and PyPI release. The first is out: [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) validates Brazilian CPF and CNPJ IDs, including the new alphanumeric CNPJ, in batch (CSV and Parquet), with a code scanner and a migration audit · [PyPI](https://pypi.org/project/ode-alfa/) v0.3.0.
+**[Open Data Engineering Toolkit](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit)** · ten small Python packages, one every one or two weeks (Dec 2026 to Apr 2027), each with its own tests and PyPI release. The first is out: [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) validates Brazilian CPF and CNPJ IDs, including the new alphanumeric CNPJ, in batch (CSV and Parquet), with a code scanner and a migration audit · [PyPI](https://pypi.org/project/ode-alfa/) v0.3.0. In alpha: [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) compares two versions of a dataset by key (inserted, removed and changed rows) · [PyPI](https://pypi.org/project/deltadiff/) 0.1.0a3.
 
 **[Technology for Human Autonomy](https://github.com/YUCAVALCANTE/technology-for-human-autonomy)** · ten projects to expand autonomy and access to services, running locally, private by default and tested with people
 
 | Project | Type | What it solves | Start |
 |---|---|---|---|
-| **Iris** · `ode-iris` | package | Charts and tables navigable by keyboard and screen reader, with an exact statistical summary | Apr 2027 |
-| **Lucid** · `ode-lucid` | package | Audits PDFs and DOCX files and produces accessible HTML without losing the source or hiding gaps | Apr 2027 |
-| **Clara** · `ode-clara` | package | Measures the complexity of public texts and checks that rewriting kept facts and deadlines | May 2027 |
-| **Veil** · `ode-veil` | package | Detects and reduces accidental exposure of personal data in files and texts, locally | May 2027 |
-| **Sentinel** · `ode-sentinel` | package | Matches products and batches against official recalls and alerts, showing when they were updated | May 2027 |
+| **Iris** · `iris-charts` | package | Charts and tables navigable by keyboard and screen reader, with an exact statistical summary | Apr 2027 |
+| **Lucid** · [`lucid-docs`](https://pypi.org/project/lucid-docs/) | package | Audits PDFs and DOCX files and produces accessible HTML without losing the source or hiding gaps | alpha 0.1.0a4 on PyPI · Dec 2026 |
+| **Clara** · `clara-text` | package | Measures the complexity of public texts and checks that rewriting kept facts and deadlines | May 2027 |
+| **Veil** · `veil-scan` | package | Detects and reduces accidental exposure of personal data in files and texts, locally | May 2027 |
+| **Sentinel** · `sentinel-recall` | package | Matches products and batches against official recalls and alerts, showing when they were updated | May 2027 |
 | **Civitas** · `project-civitas` | platform | Helps citizens find rights and public services, with versioned and reviewed rules | May 2027 |
 | **Asclepius** · `project-asclepius` | platform | Official information on access to medicines: presentations, programs and prices | Aug 2027 |
 | **Atlas Human** · `project-atlas-human` | platform | Learning paths between occupations based on skills, with explanations | Nov 2027 |
@@ -97,6 +97,8 @@ Three lines of work, open from day one: proposal, architecture, roadmap and acce
 | [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20) | Open platform for technical-interview practice. The exercise library now shows each algorithms problem’s difficulty beside its topic, checked across all 30 labels, on mobile and by keyboard | merged · Dec 2026 |
 | [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) | Each exercise page now has its own browser-tab title, generated from the catalog, so learners can tell open exercises apart. Checked across all 32 exercises | merged · Dec 2026 |
 | [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#162](https://github.com/snaglet-org/snaglet/pull/162) | Local-first desktop app that brings docs, threads, tables and a calendar together. The three repeated sizing calculations in the interface (sidebar, panes and table columns) now use the shared clamp helper, keeping each one’s behavior, with 17 new test cases | merged · Dec 2026 |
+| [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#195](https://github.com/snaglet-org/snaglet/pull/195) | Tool and hook discovery, bundling and registration stopped deleting an old copy of the SDK, unused since the SDK is embedded in each bundle. Approved by the maintainer, who opened a follow-up issue from the review | merged · Dec 2026 |
+| [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#208](https://github.com/snaglet-org/snaglet/pull/208) | Comments, docs and tests now say the SDK is embedded in each tool and hook bundle, including the two TOOL.md files agents read. A follow-up to #195 | merged · Dec 2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-04-escuro.svg">
