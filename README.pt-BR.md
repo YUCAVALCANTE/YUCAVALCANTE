@@ -63,9 +63,11 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 |---|---|---|
 | [**Coral.py**](https://github.com/YUCAVALCANTE/coral-py) · [jogar](https://yucavalcante.com/coral-py/) | Python e análise de dados | Publicado |
 | [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [jogar](https://yucavalcante.com/silk-web/) | HTML, CSS e JavaScript | Jogável, em desenvolvimento |
-| [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [jogar](https://yucavalcante.com/sepia-lab/) | Lógica, dados e IA | Protótipo jogável |
-| Mole.sql · Beaver.flow · Hermit.rs · Raven.sh · Tern.net · Mantis.sec · Nautilus.math | SQL, engenharia de dados, Rust, Linux e Git, redes, segurança, matemática | Em breve |
-| Morpho.ux | Design de interfaces e experiência (projeto especial, fora das trilhas) | Em breve |
+| [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [jogar](https://yucavalcante.com/sepia-lab/) | Lógica, dados e IA | Publicado |
+| [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [jogar](https://yucavalcante.com/hermit-rs/) | Rust e engenharia de software | Publicado |
+| [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [jogar](https://yucavalcante.com/mole-sql/jogar/) | Bancos de dados e SQL | Publicado |
+| Beaver.flow · Raven.sh · Tern.net · Mantis.sec · Nautilus.math · Finch.stat | Engenharia de dados, Linux e Git, redes, segurança, matemática, estatística | Ementa no ar, em breve |
+| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (projeto especial, fora das trilhas) | Publicado |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 

@@ -63,9 +63,11 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 |---|---|---|
 | [**Coral.py**](https://github.com/YUCAVALCANTE/coral-py) · [play](https://yucavalcante.com/coral-py/) | Python and data analysis | Published |
 | [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [play](https://yucavalcante.com/silk-web/) | HTML, CSS and JavaScript | Playable, in development |
-| [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Playable prototype |
-| Mole.sql · Beaver.flow · Hermit.rs · Raven.sh · Tern.net · Mantis.sec · Nautilus.math | SQL, data engineering, Rust, Linux and Git, networks, security, mathematics | Coming soon |
-| Morpho.ux | Interface and experience design (special project, outside the tracks) | Coming soon |
+| [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Published |
+| [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [play](https://yucavalcante.com/hermit-rs/) | Rust and software engineering | Published |
+| [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/jogar/) | Databases and SQL | Published |
+| Beaver.flow · Raven.sh · Tern.net · Mantis.sec · Nautilus.math · Finch.stat | Data engineering, Linux and Git, networks, security, mathematics, statistics | Syllabus live, coming soon |
+| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (special project, outside the tracks) | Published |
 
 **Applied research** · five larger projects, six months each
 
