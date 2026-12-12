@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · free, bilingual (PT/EN) open-source games to learn technology by playing, each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 33 free, bilingual (PT/EN) open-source games to learn technology by playing: 23 across five tracks (computational foundations, software engineering, data and AI, infrastructure and security, electronics) and 10 Studio Experiences, each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -67,7 +67,8 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [play](https://yucavalcante.com/hermit-rs/) | Rust and software engineering | Published |
 | [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/jogar/) | Databases and SQL | Published |
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec · Nautilus.math · Finch.stat | Data engineering, Linux and Git, networks, security, mathematics, statistics | Syllabus live, coming soon |
-| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (special project, outside the tracks) | Published |
+| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
+| [21 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Algorithms, architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, BI, finance and more | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
