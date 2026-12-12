@@ -55,7 +55,17 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 ### Open source
 
-Três linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
+Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
+
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+
+| Jogo | O que ensina | Situação |
+|---|---|---|
+| [**Coral.py**](https://github.com/YUCAVALCANTE/coral-py) · [jogar](https://yucavalcante.com/coral-py/) | Python e análise de dados | Publicado |
+| [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [jogar](https://yucavalcante.com/silk-web/) | HTML, CSS e JavaScript | Jogável, em desenvolvimento |
+| [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [jogar](https://yucavalcante.com/sepia-lab/) | Lógica, dados e IA | Protótipo jogável |
+| Mole.sql · Beaver.flow · Hermit.rs · Raven.sh · Tern.net · Mantis.sec · Nautilus.math | SQL, engenharia de dados, Rust, Linux e Git, redes, segurança, matemática | Em breve |
+| Morpho.ux | Design de interfaces e experiência (projeto especial, fora das trilhas) | Em breve |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
