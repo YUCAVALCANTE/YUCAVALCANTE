@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 33 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: 23 em cinco trilhas (fundamentos computacionais, engenharia de software, dados e IA, infraestrutura e segurança, eletrônica) e 10 Studio Experiences, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -67,7 +67,8 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [jogar](https://yucavalcante.com/hermit-rs/) | Rust e engenharia de software | Publicado |
 | [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [jogar](https://yucavalcante.com/mole-sql/jogar/) | Bancos de dados e SQL | Publicado |
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec · Nautilus.math · Finch.stat | Engenharia de dados, Linux e Git, redes, segurança, matemática, estatística | Ementa no ar, em breve |
-| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (projeto especial, fora das trilhas) | Publicado |
+| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
+| [Mais 21 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Algoritmos, arquitetura, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
