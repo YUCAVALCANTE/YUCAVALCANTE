@@ -55,7 +55,17 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 ### Open source
 
-Three lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
+Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
+
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · free, bilingual (PT/EN) open-source games to learn technology by playing, each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+
+| Game | What it teaches | Status |
+|---|---|---|
+| [**Coral.py**](https://github.com/YUCAVALCANTE/coral-py) · [play](https://yucavalcante.com/coral-py/) | Python and data analysis | Published |
+| [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [play](https://yucavalcante.com/silk-web/) | HTML, CSS and JavaScript | Playable, in development |
+| [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Playable prototype |
+| Mole.sql · Beaver.flow · Hermit.rs · Raven.sh · Tern.net · Mantis.sec · Nautilus.math | SQL, data engineering, Rust, Linux and Git, networks, security, mathematics | Coming soon |
+| Morpho.ux | Interface and experience design (special project, outside the tracks) | Coming soon |
 
 **Applied research** · five larger projects, six months each
 
