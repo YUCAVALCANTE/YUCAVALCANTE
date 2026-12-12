@@ -1,0 +1,41 @@
+# Atualiza as contribuições aceitas em projetos de outras pessoas nos READMEs do perfil.
+# O GitHub não avisa este repositório quando um PR é aceito em outro, então a busca roda
+# a cada 6 horas e também pode ser disparada à mão (Actions > Contribuições > Run workflow).
+name: Contribuições
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribuicoes
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Buscar PRs aceitos e regenerar painel e READMEs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PERFIL_USUARIO: ${{ github.repository_owner }}
+        run: python3 assets/contribuicoes.py
+
+      - name: Salvar se algo mudou
+        run: |
+          if git diff --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.pt-BR.md assets/contrib-*.svg
+          git commit -m "Contribuições: atualização automática"
+          git push

@@ -1,0 +1,86 @@
+{
+  "_comentario": "Descrições das contribuições aceitas, por repositório#número. Um PR aceito que não esteja aqui entra com o próprio título. 'curto' vai no cartão do painel; 'descricao' na lista; 'nome' e 'status' são opcionais.",
+  "contribuicoes": {
+    "ValeryJL/kuota-web#30": {
+      "nome": "Kuota",
+      "curto": {
+        "pt": "Analíticas ganham exportação do resumo e da projeção em CSV",
+        "en": "Analytics can export the summary and projection as CSV"
+      },
+      "descricao": {
+        "pt": "Aplicativo de finanças pessoais com cuotas, gastos fixos e espaços compartilhados. A tela de Analíticas ganhou um botão para exportar em CSV o resumo por cartão e a projeção dos próximos seis meses, com acentos preservados e proteção contra fórmulas, com 9 testes novos",
+        "en": "Personal finance app for instalments, fixed expenses and shared spaces. The Analytics screen gained a button that exports the per-card summary and the six-month projection as CSV, keeping accents and guarding against formula injection, with 9 new tests"
+      }
+    },
+    "snaglet-org/snaglet#208": {
+      "nome": "Snaglet",
+      "curto": {
+        "pt": "Docs e testes passam a dizer que o SDK vai embutido em cada pacote",
+        "en": "Docs and tests now say the SDK is embedded in each bundle"
+      },
+      "descricao": {
+        "pt": "Os comentários, a documentação e os testes passaram a dizer que o SDK é embutido em cada pacote de ferramentas e hooks, inclusive os dois TOOL.md que os agentes leem. Continuação do #195",
+        "en": "Comments, docs and tests now say the SDK is embedded in each tool and hook bundle, including the two TOOL.md files agents read. A follow-up to #195"
+      }
+    },
+    "snaglet-org/snaglet#195": {
+      "nome": "Snaglet",
+      "curto": {
+        "pt": "Deixou de apagar uma cópia antiga e sem uso do SDK",
+        "en": "Stopped deleting an old, unused copy of the SDK"
+      },
+      "descricao": {
+        "pt": "A descoberta, o empacotamento e o registro de ferramentas e hooks deixaram de apagar uma cópia antiga do SDK, sem uso desde que ele passou a ser embutido em cada pacote. Aprovado pela mantenedora, que abriu uma issue de continuação a partir da revisão",
+        "en": "Tool and hook discovery, bundling and registration stopped deleting an old copy of the SDK, unused since the SDK is embedded in each bundle. Approved by the maintainer, who opened a follow-up issue from the review"
+      }
+    },
+    "snaglet-org/snaglet#162": {
+      "nome": "Snaglet",
+      "curto": {
+        "pt": "Três cálculos de tamanho passam a usar o clamp compartilhado",
+        "en": "Three sizing calculations now reuse the shared clamp helper"
+      },
+      "descricao": {
+        "pt": "Aplicativo de desktop local-first que reúne documentos, conversas, tabelas e agenda. Os três cálculos de tamanho repetidos na interface (barra lateral, painéis e colunas de tabela) passaram a usar a função compartilhada clamp, mantendo o comportamento de cada um, com 17 casos de teste novos",
+        "en": "Local-first desktop app that brings docs, threads, tables and a calendar together. The three repeated sizing calculations in the interface (sidebar, panes and table columns) now use the shared clamp helper, keeping each one’s behavior, with 17 new test cases"
+      }
+    },
+    "ali0786mehdi/OpenFlow#21": {
+      "nome": "OpenFlow",
+      "curto": {
+        "pt": "Cada exercício ganha um título próprio na aba do navegador",
+        "en": "Each exercise page gets its own browser-tab title"
+      },
+      "descricao": {
+        "pt": "Cada página de exercício ganhou um título próprio na aba do navegador, gerado a partir do catálogo, para o estudante distinguir os exercícios abertos. Conferido nos 32 exercícios",
+        "en": "Each exercise page now has its own browser-tab title, generated from the catalog, so learners can tell open exercises apart. Checked across all 32 exercises"
+      }
+    },
+    "ali0786mehdi/OpenFlow#20": {
+      "nome": "OpenFlow",
+      "curto": {
+        "pt": "A biblioteca de exercícios mostra a dificuldade de cada problema",
+        "en": "The practice library shows each problem's difficulty"
+      },
+      "descricao": {
+        "pt": "Plataforma aberta de preparação para entrevistas técnicas. A biblioteca de exercícios passou a mostrar a dificuldade de cada problema de algoritmos ao lado do tema, conferida nos 30 rótulos, no celular e pelo teclado",
+        "en": "Open platform for technical-interview practice. The exercise library now shows each algorithms problem’s difficulty beside its topic, checked across all 30 labels, on mobile and by keyboard"
+      }
+    },
+    "sumioshi/wacrew#152": {
+      "nome": "wacrew",
+      "curto": {
+        "pt": "Imagens do chat acessíveis: texto alternativo, link e foco",
+        "en": "Accessible chat images: alt text, original link and focus"
+      },
+      "descricao": {
+        "pt": "Automação open source de atendimento no WhatsApp. Imagens do chat ficaram acessíveis: texto alternativo a partir da legenda, link para o arquivo original e foco visível pelo teclado, com 11 testes",
+        "en": "Open-source WhatsApp customer-service automation. Made chat images accessible: alt text from the caption, a link to the original file and visible keyboard focus, with 11 tests"
+      },
+      "status": {
+        "pt": "aceito e publicado",
+        "en": "merged and deployed"
+      }
+    }
+  }
+}

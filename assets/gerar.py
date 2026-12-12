@@ -1,6 +1,7 @@
 """Gera as imagens SVG do README do perfil, na estética de yucavalcante.com (versões clara e escura).
 
 Uso: python assets/gerar.py   (lê a foto de ../site/img/yury-240.jpg, se existir)
+O painel de contribuições é gerado por contribuicoes.py.
 Gera as versões em inglês (padrão do README.md) e em português (sufixo -pt, para README.pt-BR.md).
 """
 
@@ -89,10 +90,11 @@ def linha_pesquisa(c: dict, lingua: str) -> str:
 '''
 
 
-for tema, c in TEMAS.items():
-    for lingua, sufixo in (("en", ""), ("pt", "-pt")):
-        salvar(f"banner-{tema}{sufixo}.svg", banner(c, LEMA[lingua]))
-        salvar(f"pesquisa-{tema}{sufixo}.svg", linha_pesquisa(c, lingua))
-    for n in range(1, 6):
-        salvar(f"secao-{n:02d}-{tema}.svg", divisoria(n, c))
-print("ok")
+if __name__ == "__main__":
+    for tema, c in TEMAS.items():
+        for lingua, sufixo in (("en", ""), ("pt", "-pt")):
+            salvar(f"banner-{tema}{sufixo}.svg", banner(c, LEMA[lingua]))
+            salvar(f"pesquisa-{tema}{sufixo}.svg", linha_pesquisa(c, lingua))
+        for n in range(1, 6):
+            salvar(f"secao-{n:02d}-{tema}.svg", divisoria(n, c))
+    print("ok")

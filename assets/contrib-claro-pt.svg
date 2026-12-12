@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 496" width="900" height="496" role="img" aria-label="7 contribuições aceitas em 4 projetos de outras pessoas, da mais nova para a mais velha">
+  <rect width="900" height="496" fill="#f1ede4" rx="4"/>
+  <text x="24" y="70" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#cf2a15">7</text>
+  <text x="72" y="48" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#151515">contribuições aceitas</text>
+  <text x="72" y="70" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="1.5" fill="#66635c">4 PROJETOS · DESDE DEZ/2026</text>
+  <line x1="24" y1="86" x2="876" y2="86" stroke="#d6cfbf" stroke-width="1.5"/>
+  <rect x="24" y="104" width="276" height="112" rx="6" fill="none" stroke="#cf2a15" stroke-width="2"/>
+  <circle cx="48" cy="132" r="5" fill="#cf2a15"/>
+  <text x="62" y="137" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">Kuota</text>
+  <text x="282" y="137" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#30</text>
+  <text x="42" y="156" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">12 DEZ 2026</text>
+  <text x="42" y="176" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">Analíticas ganham exportação do</text>
+  <text x="42" y="194" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">resumo e da projeção em CSV</text>
+  <rect x="312" y="104" width="276" height="112" rx="6" fill="none" stroke="#d6cfbf" stroke-width="1.5"/>
+  <circle cx="336" cy="132" r="5" fill="#8fa39a"/>
+  <text x="350" y="137" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">Snaglet</text>
+  <text x="570" y="137" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#208</text>
+  <text x="330" y="156" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">10 DEZ 2026</text>
+  <text x="330" y="176" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">Docs e testes passam a dizer que o</text>
+  <text x="330" y="194" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">SDK vai embutido em cada pacote</text>
+  <rect x="600" y="104" width="276" height="112" rx="6" fill="none" stroke="#d6cfbf" stroke-width="1.5"/>
+  <circle cx="624" cy="132" r="5" fill="#8fa39a"/>
+  <text x="638" y="137" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">Snaglet</text>
+  <text x="858" y="137" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#195</text>
+  <text x="618" y="156" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">10 DEZ 2026</text>
+  <text x="618" y="176" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">Deixou de apagar uma cópia antiga e</text>
+  <text x="618" y="194" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">sem uso do SDK</text>
+  <rect x="24" y="228" width="276" height="112" rx="6" fill="none" stroke="#d6cfbf" stroke-width="1.5"/>
+  <circle cx="48" cy="256" r="5" fill="#8fa39a"/>
+  <text x="62" y="261" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">Snaglet</text>
+  <text x="282" y="261" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#162</text>
+  <text x="42" y="280" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">7 DEZ 2026</text>
+  <text x="42" y="300" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">Três cálculos de tamanho passam a</text>
+  <text x="42" y="318" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">usar o clamp compartilhado</text>
+  <rect x="312" y="228" width="276" height="112" rx="6" fill="none" stroke="#d6cfbf" stroke-width="1.5"/>
+  <circle cx="336" cy="256" r="5" fill="#8fa39a"/>
+  <text x="350" y="261" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">OpenFlow</text>
+  <text x="570" y="261" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#21</text>
+  <text x="330" y="280" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">7 DEZ 2026</text>
+  <text x="330" y="300" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">Cada exercício ganha um título</text>
+  <text x="330" y="318" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">próprio na aba do navegador</text>
+  <rect x="600" y="228" width="276" height="112" rx="6" fill="none" stroke="#d6cfbf" stroke-width="1.5"/>
+  <circle cx="624" cy="256" r="5" fill="#8fa39a"/>
+  <text x="638" y="261" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">OpenFlow</text>
+  <text x="858" y="261" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#20</text>
+  <text x="618" y="280" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">7 DEZ 2026</text>
+  <text x="618" y="300" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">A biblioteca de exercícios mostra a</text>
+  <text x="618" y="318" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">dificuldade de cada problema</text>
+  <rect x="24" y="352" width="276" height="112" rx="6" fill="none" stroke="#d6cfbf" stroke-width="1.5"/>
+  <circle cx="48" cy="380" r="5" fill="#8fa39a"/>
+  <text x="62" y="385" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#151515">wacrew</text>
+  <text x="282" y="385" text-anchor="end" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#cf2a15">#152</text>
+  <text x="42" y="404" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" fill="#66635c">6 DEZ 2026</text>
+  <text x="42" y="424" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">Imagens do chat acessíveis: texto</text>
+  <text x="42" y="442" font-family="'Inter Tight', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#66635c">alternativo, link e foco</text>
+</svg>

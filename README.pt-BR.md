@@ -99,16 +99,33 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | **Prometheus** · `project-prometheus` | plataforma | Conhecimento e exercícios num servidor local que funciona sem internet | jan/2028 |
 | **Athena** · `project-athena` | plataforma | Assistente local para profissionais com deficiência analisarem dados com autonomia | mai/2028 |
 
+<!-- contribuicoes:inicio -->
 **Contribuições em projetos de outras pessoas** · correções revisadas e aceitas por quem mantém cada projeto · [todas as aceitas](https://github.com/search?q=is%3Apr+author%3AYUCAVALCANTE+is%3Amerged+-user%3AYUCAVALCANTE&type=pullrequests)
+
+<a href="https://github.com/search?q=is%3Apr+author%3AYUCAVALCANTE+is%3Amerged+-user%3AYUCAVALCANTE&type=pullrequests">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-escuro-pt.svg">
+  <img src="assets/contrib-claro-pt.svg" alt="7 contribuições aceitas em 4 projetos de outras pessoas, da mais nova para a mais velha" width="100%">
+</picture>
+</a>
+
+[**Kuota**](https://github.com/ValeryJL/kuota-web) [#30](https://github.com/ValeryJL/kuota-web/pull/30) · [**Snaglet**](https://github.com/snaglet-org/snaglet) [#208](https://github.com/snaglet-org/snaglet/pull/208) [#195](https://github.com/snaglet-org/snaglet/pull/195) [#162](https://github.com/snaglet-org/snaglet/pull/162) · [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20) · [**wacrew**](https://github.com/sumioshi/wacrew) [#152](https://github.com/sumioshi/wacrew/pull/152)
+
+<details>
+<summary>O que fiz em cada uma (7)</summary>
 
 | Projeto | O que fiz | Status |
 |---|---|---|
-| [**wacrew**](https://github.com/sumioshi/wacrew) · [#152](https://github.com/sumioshi/wacrew/pull/152) | Automação open source de atendimento no WhatsApp. Imagens do chat ficaram acessíveis: texto alternativo a partir da legenda, link para o arquivo original e foco visível pelo teclado, com 11 testes | aceito e publicado · dez/2026 |
-| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20) | Plataforma aberta de preparação para entrevistas técnicas. A biblioteca de exercícios passou a mostrar a dificuldade de cada problema de algoritmos ao lado do tema, conferida nos 30 rótulos, no celular e pelo teclado | aceito · dez/2026 |
-| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) | Cada página de exercício ganhou um título próprio na aba do navegador, gerado a partir do catálogo, para o estudante distinguir os exercícios abertos. Conferido nos 32 exercícios | aceito · dez/2026 |
-| [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#162](https://github.com/snaglet-org/snaglet/pull/162) | Aplicativo de desktop local-first que reúne documentos, conversas, tabelas e agenda. Os três cálculos de tamanho repetidos na interface (barra lateral, painéis e colunas de tabela) passaram a usar a função compartilhada clamp, mantendo o comportamento de cada um, com 17 casos de teste novos | aceito · dez/2026 |
-| [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#195](https://github.com/snaglet-org/snaglet/pull/195) | A descoberta, o empacotamento e o registro de ferramentas e hooks deixaram de apagar uma cópia antiga do SDK, sem uso desde que ele passou a ser embutido em cada pacote. Aprovado pela mantenedora, que abriu uma issue de continuação a partir da revisão | aceito · dez/2026 |
+| [**Kuota**](https://github.com/ValeryJL/kuota-web) · [#30](https://github.com/ValeryJL/kuota-web/pull/30) | Aplicativo de finanças pessoais com cuotas, gastos fixos e espaços compartilhados. A tela de Analíticas ganhou um botão para exportar em CSV o resumo por cartão e a projeção dos próximos seis meses, com acentos preservados e proteção contra fórmulas, com 9 testes novos | aceito · dez/2026 |
 | [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#208](https://github.com/snaglet-org/snaglet/pull/208) | Os comentários, a documentação e os testes passaram a dizer que o SDK é embutido em cada pacote de ferramentas e hooks, inclusive os dois TOOL.md que os agentes leem. Continuação do #195 | aceito · dez/2026 |
+| [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#195](https://github.com/snaglet-org/snaglet/pull/195) | A descoberta, o empacotamento e o registro de ferramentas e hooks deixaram de apagar uma cópia antiga do SDK, sem uso desde que ele passou a ser embutido em cada pacote. Aprovado pela mantenedora, que abriu uma issue de continuação a partir da revisão | aceito · dez/2026 |
+| [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#162](https://github.com/snaglet-org/snaglet/pull/162) | Aplicativo de desktop local-first que reúne documentos, conversas, tabelas e agenda. Os três cálculos de tamanho repetidos na interface (barra lateral, painéis e colunas de tabela) passaram a usar a função compartilhada clamp, mantendo o comportamento de cada um, com 17 casos de teste novos | aceito · dez/2026 |
+| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) | Cada página de exercício ganhou um título próprio na aba do navegador, gerado a partir do catálogo, para o estudante distinguir os exercícios abertos. Conferido nos 32 exercícios | aceito · dez/2026 |
+| [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) · [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20) | Plataforma aberta de preparação para entrevistas técnicas. A biblioteca de exercícios passou a mostrar a dificuldade de cada problema de algoritmos ao lado do tema, conferida nos 30 rótulos, no celular e pelo teclado | aceito · dez/2026 |
+| [**wacrew**](https://github.com/sumioshi/wacrew) · [#152](https://github.com/sumioshi/wacrew/pull/152) | Automação open source de atendimento no WhatsApp. Imagens do chat ficaram acessíveis: texto alternativo a partir da legenda, link para o arquivo original e foco visível pelo teclado, com 11 testes | aceito e publicado · dez/2026 |
+
+</details>
+<!-- contribuicoes:fim -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-04-escuro.svg">
