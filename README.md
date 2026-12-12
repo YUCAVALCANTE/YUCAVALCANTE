@@ -66,7 +66,8 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Published |
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [play](https://yucavalcante.com/hermit-rs/) | Rust and software engineering | Published |
 | [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/jogar/) | Databases and SQL | Published |
-| Beaver.flow · Raven.sh · Tern.net · Mantis.sec · Nautilus.math · Finch.stat | Data engineering, Linux and Git, networks, security, mathematics, statistics | Syllabus live, coming soon |
+| [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [play](https://yucavalcante.com/nautilus-math/jogar/) | Computational mathematics | Published |
+| Beaver.flow · Raven.sh · Tern.net · Mantis.sec · Finch.stat | Data engineering, Linux and Git, networks, security, statistics | Syllabus live, coming soon |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
 | [21 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Algorithms, architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, BI, finance and more | Design written, coming later |
 
