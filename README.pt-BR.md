@@ -69,9 +69,10 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [jogar](https://yucavalcante.com/nautilus-math/) | Matemática computacional | Publicado |
 | [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [jogar](https://yucavalcante.com/finch-stat/) | Estatística | Publicado |
 | [**Bison.sys**](https://github.com/YUCAVALCANTE/bison-sys) · [jogar](https://yucavalcante.com/bison-sys/) | Arquitetura de computadores | Publicado |
+| [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [jogar](https://yucavalcante.com/octopus-alg/) | Algoritmos e estruturas de dados | Publicado |
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec | Engenharia de dados, Linux e Git, redes, segurança | Ementa no ar, em breve |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
-| [Mais 20 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Algoritmos, arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
+| [Mais 19 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
