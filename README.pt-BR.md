@@ -67,7 +67,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [jogar](https://yucavalcante.com/hermit-rs/) | Rust e engenharia de software | Publicado |
 | [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [jogar](https://yucavalcante.com/mole-sql/jogar/) | Bancos de dados e SQL | Publicado |
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [jogar](https://yucavalcante.com/nautilus-math/) | Matemática computacional | Publicado |
-| [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [jogar](https://yucavalcante.com/finch-stat/jogar/) | Estatística | Publicado |
+| [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [jogar](https://yucavalcante.com/finch-stat/) | Estatística | Publicado |
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec | Engenharia de dados, Linux e Git, redes, segurança | Ementa no ar, em breve |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
 | [Mais 21 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Algoritmos, arquitetura, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
