@@ -66,7 +66,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Published |
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [play](https://yucavalcante.com/hermit-rs/) | Rust and software engineering | Published |
 | [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/jogar/) | Databases and SQL | Published |
-| [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [play](https://yucavalcante.com/nautilus-math/jogar/) | Computational mathematics | Published |
+| [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [play](https://yucavalcante.com/nautilus-math/) | Computational mathematics | Published |
 | [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [play](https://yucavalcante.com/finch-stat/jogar/) | Statistics | Published |
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec | Data engineering, Linux and Git, networks, security | Syllabus live, coming soon |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
