@@ -72,8 +72,10 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [jogar](https://yucavalcante.com/octopus-alg/) | Algoritmos e estruturas de dados | Publicado |
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec | Engenharia de dados, Linux e Git, redes, segurança | Ementa no ar, em breve |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
-| [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience) | Publicado |
-| [Mais 18 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
+| [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, fora das trilhas) | Publicado |
+| [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, fora das trilhas) | Publicado |
+| [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, fora das trilhas) | Publicado |
+| [Mais 16 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
