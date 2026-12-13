@@ -73,8 +73,9 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec | Data engineering, Linux and Git, networks, security | Syllabus live, coming soon |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [play](https://yucavalcante.com/fox-fin/) | Financial modelling and Excel (Studio Experience, outside the tracks) | Published |
+| [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, outside the tracks) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, outside the tracks) | Published |
-| [17 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, BI, business finance and more | Design written, coming later |
+| [16 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, BI, business finance and more | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
