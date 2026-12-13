@@ -73,7 +73,8 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | Beaver.flow · Raven.sh · Tern.net · Mantis.sec | Engenharia de dados, Linux e Git, redes, segurança | Ementa no ar, em breve |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, fora das trilhas) | Publicado |
-| [Mais 18 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
+| [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, fora das trilhas) | Publicado |
+| [Mais 17 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, BI, finanças e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
