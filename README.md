@@ -65,7 +65,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [play](https://yucavalcante.com/silk-web/) | HTML, CSS and JavaScript | Playable, in development |
 | [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Published |
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [play](https://yucavalcante.com/hermit-rs/) | Rust and software engineering | Published |
-| [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/jogar/) | Databases and SQL | Published |
+| [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/) | Databases and SQL | Published |
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [play](https://yucavalcante.com/nautilus-math/) | Computational mathematics | Published |
 | [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [play](https://yucavalcante.com/finch-stat/) | Statistics | Published |
 | [**Bison.sys**](https://github.com/YUCAVALCANTE/bison-sys) · [play](https://yucavalcante.com/bison-sys/) | Computer architecture | Published |
