@@ -65,7 +65,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [jogar](https://yucavalcante.com/silk-web/) | HTML, CSS e JavaScript | Jogável, em desenvolvimento |
 | [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [jogar](https://yucavalcante.com/sepia-lab/) | Lógica, dados e IA | Publicado |
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [jogar](https://yucavalcante.com/hermit-rs/) | Rust e engenharia de software | Publicado |
-| [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [jogar](https://yucavalcante.com/mole-sql/jogar/) | Bancos de dados e SQL | Publicado |
+| [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [jogar](https://yucavalcante.com/mole-sql/) | Bancos de dados e SQL | Publicado |
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [jogar](https://yucavalcante.com/nautilus-math/) | Matemática computacional | Publicado |
 | [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [jogar](https://yucavalcante.com/finch-stat/) | Estatística | Publicado |
 | [**Bison.sys**](https://github.com/YUCAVALCANTE/bison-sys) · [jogar](https://yucavalcante.com/bison-sys/) | Arquitetura de computadores | Publicado |
