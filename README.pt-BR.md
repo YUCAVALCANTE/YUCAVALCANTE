@@ -116,17 +116,18 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 <a href="https://github.com/search?q=is%3Apr+author%3AYUCAVALCANTE+is%3Amerged+-user%3AYUCAVALCANTE&type=pullrequests">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-escuro-pt.svg">
-  <img src="assets/contrib-claro-pt.svg" alt="8 contribuições aceitas em 4 projetos de outras pessoas, da mais nova para a mais velha" width="100%">
+  <img src="assets/contrib-claro-pt.svg" alt="9 contribuições aceitas em 5 projetos de outras pessoas, da mais nova para a mais velha" width="100%">
 </picture>
 </a>
 
-[**wacrew**](https://github.com/sumioshi/wacrew) [#206](https://github.com/sumioshi/wacrew/pull/206) [#152](https://github.com/sumioshi/wacrew/pull/152) · [**Kuota**](https://github.com/ValeryJL/kuota-web) [#30](https://github.com/ValeryJL/kuota-web/pull/30) · [**Snaglet**](https://github.com/snaglet-org/snaglet) [#208](https://github.com/snaglet-org/snaglet/pull/208) [#195](https://github.com/snaglet-org/snaglet/pull/195) [#162](https://github.com/snaglet-org/snaglet/pull/162) · [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20)
+[**keyparity**](https://github.com/keyparity/keyparity) [#76](https://github.com/keyparity/keyparity/pull/76) · [**wacrew**](https://github.com/sumioshi/wacrew) [#206](https://github.com/sumioshi/wacrew/pull/206) [#152](https://github.com/sumioshi/wacrew/pull/152) · [**Kuota**](https://github.com/ValeryJL/kuota-web) [#30](https://github.com/ValeryJL/kuota-web/pull/30) · [**Snaglet**](https://github.com/snaglet-org/snaglet) [#208](https://github.com/snaglet-org/snaglet/pull/208) [#195](https://github.com/snaglet-org/snaglet/pull/195) [#162](https://github.com/snaglet-org/snaglet/pull/162) · [**OpenFlow**](https://github.com/ali0786mehdi/OpenFlow) [#21](https://github.com/ali0786mehdi/OpenFlow/pull/21) [#20](https://github.com/ali0786mehdi/OpenFlow/pull/20)
 
 <details>
-<summary>O que fiz em cada uma (8)</summary>
+<summary>O que fiz em cada uma (9)</summary>
 
 | Projeto | O que fiz | Status |
 |---|---|---|
+| [**keyparity**](https://github.com/keyparity/keyparity) · [#76](https://github.com/keyparity/keyparity/pull/76) | Share scan ignore list between commands | aceito · dez/2026 |
 | [**wacrew**](https://github.com/sumioshi/wacrew) · [#206](https://github.com/sumioshi/wacrew/pull/206) | Ignora atalhos do editor durante a digitação | aceito · dez/2026 |
 | [**Kuota**](https://github.com/ValeryJL/kuota-web) · [#30](https://github.com/ValeryJL/kuota-web/pull/30) | Aplicativo de finanças pessoais com cuotas, gastos fixos e espaços compartilhados. A tela de Analíticas ganhou um botão para exportar em CSV o resumo por cartão e a projeção dos próximos seis meses, com acentos preservados e proteção contra fórmulas, com 9 testes novos | aceito · dez/2026 |
 | [**Snaglet**](https://github.com/snaglet-org/snaglet) · [#208](https://github.com/snaglet-org/snaglet/pull/208) | Os comentários, a documentação e os testes passaram a dizer que o SDK é embutido em cada pacote de ferramentas e hooks, inclusive os dois TOOL.md que os agentes leem. Continuação do #195 | aceito · dez/2026 |
