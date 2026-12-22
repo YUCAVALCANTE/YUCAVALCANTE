@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 39 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: 23 em cinco trilhas (fundamentos computacionais, engenharia de software, dados e IA, infraestrutura e segurança, eletrônica) e 10 Studio Experiences, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 40 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: 28 em cinco trilhas (fundamentos computacionais, engenharia de software, dados e IA, infraestrutura e segurança, eletrônica) e 12 Studio Experiences, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
