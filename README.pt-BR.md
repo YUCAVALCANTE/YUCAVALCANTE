@@ -72,7 +72,8 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [jogar](https://yucavalcante.com/octopus-alg/) | Algoritmos e estruturas de dados | Publicado |
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [jogar](https://yucavalcante.com/beaver-flow/) | Engenharia de dados | Publicado |
 | [**Raven.sh**](https://github.com/YUCAVALCANTE/raven-sh) · [jogar](https://yucavalcante.com/raven-sh/) | Linux, Git e DevOps | Publicado |
-| Tern.net · Mantis.sec | Redes, segurança | Ementa no ar, em breve |
+| [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [jogar](https://yucavalcante.com/mantis-sec/) | Segurança cibernética | Publicado |
+| Tern.net | Redes de computadores | Ementa no ar, em breve |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, fora das trilhas) | Publicado |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, fora das trilhas) | Publicado |
