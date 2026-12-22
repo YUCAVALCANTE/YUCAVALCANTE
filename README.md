@@ -73,7 +73,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [play](https://yucavalcante.com/beaver-flow/) | Data engineering | Published |
 | [**Raven.sh**](https://github.com/YUCAVALCANTE/raven-sh) · [play](https://yucavalcante.com/raven-sh/) | Linux, Git and DevOps | Published |
 | [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [play](https://yucavalcante.com/mantis-sec/) | Cybersecurity | Published |
-| Tern.net | Computer networks | Syllabus live, coming soon |
+| [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [play](https://yucavalcante.com/tern-net/) | Computer networks | Published |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [play](https://yucavalcante.com/owl-bi/) | Business Intelligence and data modeling (Studio Experience, outside the tracks) | Published |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [play](https://yucavalcante.com/fox-fin/) | Financial modelling and Excel (Studio Experience, outside the tracks) | Published |
