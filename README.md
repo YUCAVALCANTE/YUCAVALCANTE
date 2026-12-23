@@ -74,12 +74,13 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Raven.sh**](https://github.com/YUCAVALCANTE/raven-sh) · [play](https://yucavalcante.com/raven-sh/) | Linux, Git and DevOps | Published |
 | [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [play](https://yucavalcante.com/mantis-sec/) | Cybersecurity | Published |
 | [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [play](https://yucavalcante.com/tern-net/) | Computer networks | Published |
+| [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [play](https://yucavalcante.com/termite-cicd/) | DevOps and CI/CD | Published |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [play](https://yucavalcante.com/owl-bi/) | Business Intelligence and data modeling (Studio Experience, outside the tracks) | Published |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [play](https://yucavalcante.com/fox-fin/) | Financial modelling and Excel (Studio Experience, outside the tracks) | Published |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, outside the tracks) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, outside the tracks) | Published |
-| [15 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, business finance and more | Design written, coming later |
+| [21 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, business finance and more | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
