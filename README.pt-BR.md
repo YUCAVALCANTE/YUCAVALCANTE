@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 40 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: 28 em cinco trilhas (fundamentos computacionais, engenharia de software, dados e IA, infraestrutura e segurança, eletrônica) e 12 Studio Experiences, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 40 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: 28 em seis trilhas (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 12 Studio Experiences, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -71,16 +71,22 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Bison.sys**](https://github.com/YUCAVALCANTE/bison-sys) · [jogar](https://yucavalcante.com/bison-sys/) | Arquitetura de computadores | Publicado |
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [jogar](https://yucavalcante.com/octopus-alg/) | Algoritmos e estruturas de dados | Publicado |
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [jogar](https://yucavalcante.com/beaver-flow/) | Engenharia de dados | Publicado |
+| [**Raccoon.ml**](https://github.com/YUCAVALCANTE/raccoon-ml) · [jogar](https://yucavalcante.com/raccoon-ml/) | Machine learning clássico com Python | Publicado |
 | [**Raven.sh**](https://github.com/YUCAVALCANTE/raven-sh) · [jogar](https://yucavalcante.com/raven-sh/) | Linux, Git e DevOps | Publicado |
 | [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [jogar](https://yucavalcante.com/mantis-sec/) | Segurança cibernética | Publicado |
 | [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [jogar](https://yucavalcante.com/tern-net/) | Redes de computadores | Publicado |
 | [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [jogar](https://yucavalcante.com/termite-cicd/) | DevOps e CI/CD | Publicado |
+| [**Elephant.gov**](https://github.com/YUCAVALCANTE/elephant-gov) · [jogar](https://yucavalcante.com/elephant-gov/) | Governança de dados | Publicado |
+| [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [jogar](https://yucavalcante.com/turtle-geo/) | Geoprocessamento com Python | Publicado |
+| [**Falcon.cloud**](https://github.com/YUCAVALCANTE/falcon-cloud) · [jogar](https://yucavalcante.com/falcon-cloud/) | Computação em nuvem e sistemas distribuídos | Publicado |
+| [**Firefly.ino**](https://github.com/YUCAVALCANTE/firefly-ino) · [jogar](https://yucavalcante.com/firefly-ino/) | Eletrônica e Arduino | Publicado |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, fora das trilhas) | Publicado |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, fora das trilhas) | Publicado |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, fora das trilhas) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, fora das trilhas) | Publicado |
-| [Mais 21 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, machine learning, deep learning, cloud, Arduino e IoT, produto, finanças e mais | Roteiro escrito, chegam depois |
+| [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, fora das trilhas) | Publicado |
+| [Mais 15 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, deep learning, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
