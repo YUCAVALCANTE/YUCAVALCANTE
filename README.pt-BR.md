@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 40 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: 28 em seis trilhas (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 12 Studio Experiences, cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 40 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 28 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 12 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -81,12 +81,12 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [jogar](https://yucavalcante.com/turtle-geo/) | Geoprocessamento com Python | Publicado |
 | [**Falcon.cloud**](https://github.com/YUCAVALCANTE/falcon-cloud) · [jogar](https://yucavalcante.com/falcon-cloud/) | Computação em nuvem e sistemas distribuídos | Publicado |
 | [**Firefly.ino**](https://github.com/YUCAVALCANTE/firefly-ino) · [jogar](https://yucavalcante.com/firefly-ino/) | Eletrônica e Arduino | Publicado |
-| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, fora das trilhas) | Publicado |
-| [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, fora das trilhas) | Publicado |
-| [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, fora das trilhas) | Publicado |
-| [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, fora das trilhas) | Publicado |
-| [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, fora das trilhas) | Publicado |
-| [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, fora das trilhas) | Publicado |
+| [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, trilha 09 · Produto e design) | Publicado |
+| [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
+| [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, trilha 10 · Finanças) | Publicado |
+| [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
+| [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
+| [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [Mais 14 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
