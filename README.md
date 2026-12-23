@@ -76,13 +76,14 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [play](https://yucavalcante.com/tern-net/) | Computer networks | Published |
 | [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [play](https://yucavalcante.com/termite-cicd/) | DevOps and CI/CD | Published |
 | [**Elephant.gov**](https://github.com/YUCAVALCANTE/elephant-gov) · [play](https://yucavalcante.com/elephant-gov/) | Data governance | Published |
+| [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [play](https://yucavalcante.com/turtle-geo/) | Geospatial analysis with Python | Published |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, outside the tracks) | Published |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [play](https://yucavalcante.com/owl-bi/) | Business Intelligence and data modeling (Studio Experience, outside the tracks) | Published |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [play](https://yucavalcante.com/fox-fin/) | Financial modelling and Excel (Studio Experience, outside the tracks) | Published |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, outside the tracks) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, outside the tracks) | Published |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, outside the tracks) | Published |
-| [19 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, business finance and more | Design written, coming later |
+| [18 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, machine learning, deep learning, cloud, Arduino and IoT, product, business finance and more | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
