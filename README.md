@@ -78,6 +78,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Raven.sh**](https://github.com/YUCAVALCANTE/raven-sh) · [play](https://yucavalcante.com/raven-sh/) | Linux, Git and DevOps | Published |
 | [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [play](https://yucavalcante.com/mantis-sec/) | Cybersecurity | Published |
 | [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [play](https://yucavalcante.com/tern-net/) | Computer networks | Published |
+| [**Weaver.hub**](https://github.com/YUCAVALCANTE/weaver-hub) · [play](https://yucavalcante.com/weaver-hub/) | GitHub for beginners | Published |
 | [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [play](https://yucavalcante.com/termite-cicd/) | DevOps and CI/CD | Published |
 | [**Elephant.gov**](https://github.com/YUCAVALCANTE/elephant-gov) · [play](https://yucavalcante.com/elephant-gov/) | Data governance | Published |
 | [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [play](https://yucavalcante.com/turtle-geo/) | Geospatial analysis with Python | Published |
