@@ -64,6 +64,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Coral.py**](https://github.com/YUCAVALCANTE/coral-py) · [play](https://yucavalcante.com/coral-py/) | Python and data analysis | Published |
 | [**Silk.web**](https://github.com/YUCAVALCANTE/silk-web) · [play](https://yucavalcante.com/silk-web/) | HTML, CSS and JavaScript | Playable, in development |
 | [**Sepia.lab**](https://github.com/YUCAVALCANTE/sepia-lab) · [play](https://yucavalcante.com/sepia-lab/) | Logic, data and AI | Published |
+| [**Armadillo.ts**](https://github.com/YUCAVALCANTE/armadillo-ts) · [play](https://yucavalcante.com/armadillo-ts/) | TypeScript and React | Published |
 | [**Hermit.rs**](https://github.com/YUCAVALCANTE/hermit-rs) · [play](https://yucavalcante.com/hermit-rs/) | Rust and software engineering | Published |
 | [**Mole.sql**](https://github.com/YUCAVALCANTE/mole-sql) · [play](https://yucavalcante.com/mole-sql/) | Databases and SQL | Published |
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [play](https://yucavalcante.com/nautilus-math/) | Computational mathematics | Published |
@@ -88,7 +89,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, track 10 · Finance) | Published |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, track 10 · Finance) | Published |
-| [13 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, product, business finance and more | Design written, coming later |
+| [12 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, product, business finance and more | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
