@@ -77,6 +77,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Raven.sh**](https://github.com/YUCAVALCANTE/raven-sh) · [jogar](https://yucavalcante.com/raven-sh/) | Linux, Git e DevOps | Publicado |
 | [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [jogar](https://yucavalcante.com/mantis-sec/) | Segurança cibernética | Publicado |
 | [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [jogar](https://yucavalcante.com/tern-net/) | Redes de computadores | Publicado |
+| [**Weaver.hub**](https://github.com/YUCAVALCANTE/weaver-hub) · [jogar](https://yucavalcante.com/weaver-hub/) | GitHub para iniciantes | Publicado |
 | [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [jogar](https://yucavalcante.com/termite-cicd/) | DevOps e CI/CD | Publicado |
 | [**Elephant.gov**](https://github.com/YUCAVALCANTE/elephant-gov) · [jogar](https://yucavalcante.com/elephant-gov/) | Governança de dados | Publicado |
 | [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [jogar](https://yucavalcante.com/turtle-geo/) | Geoprocessamento com Python | Publicado |
@@ -88,7 +89,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 13 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
+| [Mais 12 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
