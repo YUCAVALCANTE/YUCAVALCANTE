@@ -90,7 +90,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, track 10 · Finance) | Published |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, track 10 · Finance) | Published |
-| [12 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, product, business finance and more | Design written, coming later |
+| [11 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Software architecture, APIs, testing, mobile, product, business finance and more | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 

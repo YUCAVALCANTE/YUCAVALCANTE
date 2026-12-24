@@ -90,7 +90,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 12 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
+| [Mais 11 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Arquitetura de software, APIs, testes, mobile, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
