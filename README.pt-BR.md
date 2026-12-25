@@ -79,6 +79,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Mantis.sec**](https://github.com/YUCAVALCANTE/mantis-sec) · [jogar](https://yucavalcante.com/mantis-sec/) | Segurança cibernética | Publicado |
 | [**Tern.net**](https://github.com/YUCAVALCANTE/tern-net) · [jogar](https://yucavalcante.com/tern-net/) | Redes de computadores | Publicado |
 | [**Weaver.hub**](https://github.com/YUCAVALCANTE/weaver-hub) · [jogar](https://yucavalcante.com/weaver-hub/) | GitHub para iniciantes | Publicado |
+| [**Ant.api**](https://github.com/YUCAVALCANTE/ant-api) · [jogar](https://yucavalcante.com/ant-api/) | Back-end e APIs: HTTP, contratos, validação, idempotência, autenticação, filas, webhooks e resiliência | Publicado |
 | [**Gecko.test**](https://github.com/YUCAVALCANTE/gecko-test) · [jogar](https://yucavalcante.com/gecko-test/) | Testes e qualidade de software: testes unitários, dublês, mutação, desempenho e liberação | Publicado |
 | [**Heron.arch**](https://github.com/YUCAVALCANTE/heron-arch) · [jogar](https://yucavalcante.com/heron-arch/) | Arquitetura de software: trade-offs, modularidade, resiliência, DDD e ADRs | Publicado |
 | [**Koala.app**](https://github.com/YUCAVALCANTE/koala-app) · [jogar](https://yucavalcante.com/koala-app/) | Desenvolvimento mobile com Flutter e Dart | Publicado |
@@ -93,7 +94,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 8 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | APIs, engenharia de IA, produto, finanças de negócios e mais | Roteiro escrito, chegam depois |
+| [Mais 7 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Engenharia de IA, produto, automação, visualização de dados e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
