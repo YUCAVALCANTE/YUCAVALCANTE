@@ -93,9 +93,10 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
+| [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [jogar](https://yucavalcante.com/capybara-digital/) | Informática básica e vida digital segura, para quem começa do zero (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 6 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Produto, automação, visualização de dados e mais | Roteiro escrito, chegam depois |
+| [Mais 5 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Produto, automação, visualização de dados e mais | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
