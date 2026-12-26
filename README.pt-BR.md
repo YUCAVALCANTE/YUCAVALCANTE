@@ -91,12 +91,13 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Firefly.ino**](https://github.com/YUCAVALCANTE/firefly-ino) · [jogar](https://yucavalcante.com/firefly-ino/) | Eletrônica e Arduino | Publicado |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
+| [**Chameleon.product**](https://github.com/YUCAVALCANTE/chameleon-product) · [jogar](https://yucavalcante.com/chameleon-product/) | Gestão de produtos digitais: descoberta, métricas, priorização com RICE, testes A/B e economia da unidade (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [jogar](https://yucavalcante.com/capybara-digital/) | Informática básica e vida digital segura, para quem começa do zero (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 5 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Produto, automação, visualização de dados e mais | Roteiro escrito, chegam depois |
+| [Mais 4 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | IA no trabalho, automação, gestão de projetos e visualização de dados | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
