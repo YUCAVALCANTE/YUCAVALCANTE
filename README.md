@@ -96,9 +96,10 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Lynx.ai**](https://github.com/YUCAVALCANTE/lynx-ai) · [play](https://yucavalcante.com/lynx-ai/) | Critical use of AI at work: briefs, context, checking numbers and sources, privacy and human review (Studio Experience, track 07 · Digital work) | Published |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [play](https://yucavalcante.com/capybara-digital/) | Basic computer skills and safe digital life, for people starting from zero (Studio Experience, track 07 · Digital work) | Published |
+| [**Otter.ops**](https://github.com/YUCAVALCANTE/otter-ops) · [play](https://yucavalcante.com/otter-ops/) | Project and process management: scope, critical path, risk, Scrum and Kanban, Lean and bottlenecks, on ten simulated management tools (Studio Experience, track 09 · Product and design) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, track 10 · Finance) | Published |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, track 10 · Finance) | Published |
-| [3 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Automation, project management and data visualisation | Design written, coming later |
+| [2 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Automation and data visualisation | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
