@@ -93,11 +93,12 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [play](https://yucavalcante.com/owl-bi/) | Business Intelligence and data modeling (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Chameleon.product**](https://github.com/YUCAVALCANTE/chameleon-product) · [play](https://yucavalcante.com/chameleon-product/) | Digital product management: discovery, metrics, RICE prioritization, A/B tests and unit economics (Studio Experience, track 09 · Product and design) | Published |
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [play](https://yucavalcante.com/fox-fin/) | Financial modelling and Excel (Studio Experience, track 10 · Finance) | Published |
+| [**Lynx.ai**](https://github.com/YUCAVALCANTE/lynx-ai) · [play](https://yucavalcante.com/lynx-ai/) | Critical use of AI at work: briefs, context, checking numbers and sources, privacy and human review (Studio Experience, track 07 · Digital work) | Published |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [play](https://yucavalcante.com/capybara-digital/) | Basic computer skills and safe digital life, for people starting from zero (Studio Experience, track 07 · Digital work) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, track 10 · Finance) | Published |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, track 10 · Finance) | Published |
-| [4 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | AI at work, automation, project management and data visualisation | Design written, coming later |
+| [3 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Automation, project management and data visualisation | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
