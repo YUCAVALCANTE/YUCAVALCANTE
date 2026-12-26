@@ -96,9 +96,10 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Lynx.ai**](https://github.com/YUCAVALCANTE/lynx-ai) · [jogar](https://yucavalcante.com/lynx-ai/) | Uso crítico de IA no trabalho: briefing, contexto, checagem de números e fontes, privacidade e revisão humana (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [jogar](https://yucavalcante.com/capybara-digital/) | Informática básica e vida digital segura, para quem começa do zero (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
+| [**Otter.ops**](https://github.com/YUCAVALCANTE/otter-ops) · [jogar](https://yucavalcante.com/otter-ops/) | Gestão de projetos e processos: escopo, caminho crítico, riscos, Scrum e Kanban, Lean e gargalos, em dez aparelhos de gestão simulados (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 3 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Automação, gestão de projetos e visualização de dados | Roteiro escrito, chegam depois |
+| [Mais 2 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Automação e visualização de dados | Roteiro escrito, chegam depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
