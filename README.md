@@ -118,11 +118,11 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 
 | Project | Type | What it solves | Start |
 |---|---|---|---|
-| **Iris** · `iris-charts` | package | Charts and tables navigable by keyboard and screen reader, with an exact statistical summary | Apr 2027 |
+| **ChartVoice** · `chartvoice` | package | Charts and tables navigable by keyboard and screen reader, with an exact statistical summary | Apr 2027 |
 | **Lucid** · [`lucid-docs`](https://pypi.org/project/lucid-docs/) | package | Audits PDFs and DOCX files and produces accessible HTML without losing the source or hiding gaps | alpha 0.1.0a4 on PyPI · Dec 2026 |
-| **Clara** · `clara-text` | package | Measures the complexity of public texts and checks that rewriting kept facts and deadlines | May 2027 |
-| **Veil** · `veil-scan` | package | Detects and reduces accidental exposure of personal data in files and texts, locally | May 2027 |
-| **Sentinel** · `sentinel-recall` | package | Matches products and batches against official recalls and alerts, showing when they were updated | May 2027 |
+| **TextClaro** · `textclaro` | package | Measures the complexity of public texts and checks that rewriting kept facts and deadlines | May 2027 |
+| **DadoShield** · `dadoshield` | package | Detects and reduces accidental exposure of personal data in files and texts, locally | May 2027 |
+| **LoteAlert** · `lotealert` | package | Matches products and batches against official recalls and alerts, showing when they were updated | May 2027 |
 | **Civitas** · `project-civitas` | platform | Helps citizens find rights and public services, with versioned and reviewed rules | May 2027 |
 | **Asclepius** · `project-asclepius` | platform | Official information on access to medicines: presentations, programs and prices | Aug 2027 |
 | **Atlas Human** · `project-atlas-human` | platform | Learning paths between occupations based on skills, with explanations | Nov 2027 |
