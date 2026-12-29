@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 46 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 31 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 15 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 47 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 32 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 15 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -92,6 +92,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Firefly.ino**](https://github.com/YUCAVALCANTE/firefly-ino) · [jogar](https://yucavalcante.com/firefly-ino/) | Eletrônica e Arduino | Publicado |
 | [**Eel.grid**](https://github.com/YUCAVALCANTE/eel-grid) · [jogar](https://yucavalcante.com/eel-grid/) | Energia elétrica e redes inteligentes: conta de luz, proteção, painéis solares, baterias, horário de pico e microrredes, com um poraquê numa vila de igapó | Publicado |
 | [**Starling.vec**](https://github.com/YUCAVALCANTE/starling-vec) · [jogar](https://yucavalcante.com/starling-vec/) | Bancos de dados vetoriais por dentro: embeddings, distâncias, IVF, HNSW, quantização e pgvector, com um estorninho pintado em sumi-ê | Publicado |
+| [**Platypus.bio**](https://github.com/YUCAVALCANTE/platypus-bio) · [jogar](https://yucavalcante.com/platypus-bio/) | Bioinformática e DNA: ler sequências, FASTA e FASTQ em Python, alinhamento (Needleman-Wunsch, Smith-Waterman), BLAST, árvores e variantes, com sequências reais e um ornitorrinco (trilha 04 · Dados) | Publicado |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Chameleon.product**](https://github.com/YUCAVALCANTE/chameleon-product) · [jogar](https://yucavalcante.com/chameleon-product/) | Gestão de produtos digitais: descoberta, métricas, priorização com RICE, testes A/B e economia da unidade (Studio Experience, trilha 09 · Produto e design) | Publicado |
