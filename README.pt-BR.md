@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 47 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 32 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 15 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 48 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 33 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 15 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -70,6 +70,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [jogar](https://yucavalcante.com/nautilus-math/) | Matemática computacional | Publicado |
 | [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [jogar](https://yucavalcante.com/finch-stat/) | Estatística | Publicado |
 | [**Bison.sys**](https://github.com/YUCAVALCANTE/bison-sys) · [jogar](https://yucavalcante.com/bison-sys/) | Arquitetura de computadores | Publicado |
+| [**Cat.q**](https://github.com/YUCAVALCANTE/cat-q) · [jogar](https://yucavalcante.com/cat-q/) | Computação quântica sem mágica: qubits, interferência, emaranhamento, Grover, Shor, ruído e criptografia pós-quântica, com Qiskit no navegador e uma gata frajola (trilha 01 · Fundamentos computacionais) | Publicado |
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [jogar](https://yucavalcante.com/octopus-alg/) | Algoritmos e estruturas de dados | Publicado |
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [jogar](https://yucavalcante.com/beaver-flow/) | Engenharia de dados | Publicado |
 | [**Raccoon.ml**](https://github.com/YUCAVALCANTE/raccoon-ml) · [jogar](https://yucavalcante.com/raccoon-ml/) | Machine learning clássico com Python | Publicado |

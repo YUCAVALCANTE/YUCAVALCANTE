@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 47 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 32 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 15 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 48 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 33 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 15 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -70,6 +70,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Nautilus.math**](https://github.com/YUCAVALCANTE/nautilus-math) · [play](https://yucavalcante.com/nautilus-math/) | Computational mathematics | Published |
 | [**Finch.stat**](https://github.com/YUCAVALCANTE/finch-stat) · [play](https://yucavalcante.com/finch-stat/) | Statistics | Published |
 | [**Bison.sys**](https://github.com/YUCAVALCANTE/bison-sys) · [play](https://yucavalcante.com/bison-sys/) | Computer architecture | Published |
+| [**Cat.q**](https://github.com/YUCAVALCANTE/cat-q) · [play](https://yucavalcante.com/cat-q/) | Quantum computing without the magic: qubits, interference, entanglement, Grover, Shor, noise and post-quantum cryptography, with Qiskit in the browser and a tuxedo cat (track 01 · Computational foundations) | Published |
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [play](https://yucavalcante.com/octopus-alg/) | Algorithms and data structures | Published |
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [play](https://yucavalcante.com/beaver-flow/) | Data engineering | Published |
 | [**Raccoon.ml**](https://github.com/YUCAVALCANTE/raccoon-ml) · [play](https://yucavalcante.com/raccoon-ml/) | Classic machine learning with Python | Published |
