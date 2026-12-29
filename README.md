@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 42 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 29 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 13 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 43 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 30 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 13 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -90,6 +90,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [play](https://yucavalcante.com/turtle-geo/) | Geospatial analysis with Python | Published |
 | [**Falcon.cloud**](https://github.com/YUCAVALCANTE/falcon-cloud) · [play](https://yucavalcante.com/falcon-cloud/) | Cloud computing and distributed systems | Published |
 | [**Firefly.ino**](https://github.com/YUCAVALCANTE/firefly-ino) · [play](https://yucavalcante.com/firefly-ino/) | Electronics and Arduino | Published |
+| [**Eel.grid**](https://github.com/YUCAVALCANTE/eel-grid) · [play](https://yucavalcante.com/eel-grid/) | Electricity and smart grids: the power bill, protection, solar panels, batteries, peak demand and microgrids, with an electric eel in a flooded-forest village | Published |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, track 09 · Product and design) | Published |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [play](https://yucavalcante.com/owl-bi/) | Business Intelligence and data modeling (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Chameleon.product**](https://github.com/YUCAVALCANTE/chameleon-product) · [play](https://yucavalcante.com/chameleon-product/) | Digital product management: discovery, metrics, RICE prioritization, A/B tests and unit economics (Studio Experience, track 09 · Product and design) | Published |
