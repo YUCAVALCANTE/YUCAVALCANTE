@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 44 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 31 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 13 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 45 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 31 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 14 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -104,6 +104,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Bowerbird.viz**](https://github.com/YUCAVALCANTE/bowerbird-viz) · [jogar](https://yucavalcante.com/bowerbird-viz/) | Visualização de dados sem programar: escolher a medida, a forma e a escala, eixos honestos, incerteza e narrativa, com um pássaro-cetim que arruma objetos reais na mesa (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Bear.price**](https://github.com/YUCAVALCANTE/bear-price) · [jogar](https://yucavalcante.com/bear-price/) | Precificação: do custo à tabela de preços, na padaria do urso Gabriel (Studio Experience, trilha 10 · Finanças) | Publicado |
+| [**Sloth.invest**](https://github.com/YUCAVALCANTE/sloth-invest) · [jogar](https://yucavalcante.com/sloth-invest/) | Investimentos para iniciantes: juros compostos, inflação, risco, renda fixa, ações, fundos, taxas e impostos, com uma preguiça de crochê e sem recomendação (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [Mais 1 jogo](https://yucavalcante.com/code-fauna/#o-que-vem) | Automação de processos | Roteiro escrito, chega depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
