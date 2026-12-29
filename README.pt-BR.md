@@ -100,6 +100,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [jogar](https://yucavalcante.com/fox-fin/) | Modelagem financeira e Excel (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Lynx.ai**](https://github.com/YUCAVALCANTE/lynx-ai) · [jogar](https://yucavalcante.com/lynx-ai/) | Uso crítico de IA no trabalho: briefing, contexto, checagem de números e fontes, privacidade e revisão humana (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [jogar](https://yucavalcante.com/squirrel-sheet/) | Planilhas: Excel e Google Planilhas (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
+| [**Honeybee.auto**](https://github.com/YUCAVALCANTE/honeybee-auto) · [jogar](https://yucavalcante.com/honeybee-auto/) | Automação de processos sem programar: mapear o processo antes, gatilhos, regras, webhooks e APIs, erros, retentativas e duplicidade, acesso e LGPD, e medir o ganho (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [jogar](https://yucavalcante.com/capybara-digital/) | Informática básica e vida digital segura, para quem começa do zero (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Otter.ops**](https://github.com/YUCAVALCANTE/otter-ops) · [jogar](https://yucavalcante.com/otter-ops/) | Gestão de projetos e processos: escopo, caminho crítico, riscos, Scrum e Kanban, Lean e gargalos, em dez aparelhos de gestão simulados (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
@@ -108,7 +109,6 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Bear.price**](https://github.com/YUCAVALCANTE/bear-price) · [jogar](https://yucavalcante.com/bear-price/) | Precificação: do custo à tabela de preços, na padaria do urso Gabriel (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Sloth.invest**](https://github.com/YUCAVALCANTE/sloth-invest) · [jogar](https://yucavalcante.com/sloth-invest/) | Investimentos para iniciantes: juros compostos, inflação, risco, renda fixa, ações, fundos, taxas e impostos, com uma preguiça de crochê e sem recomendação (Studio Experience, trilha 10 · Finanças) | Publicado |
 | [**Hedgehog.risk**](https://github.com/YUCAVALCANTE/hedgehog-risk) · [jogar](https://yucavalcante.com/hedgehog-risk/) | Riscos, seguros e golpes: mapa de riscos, reserva, leitura de apólice, golpe do Pix, pirâmide financeira, MED e cópia de segurança, com um ouriço de fio e alfinete (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 1 jogo](https://yucavalcante.com/code-fauna/#o-que-vem) | Automação de processos | Roteiro escrito, chega depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 

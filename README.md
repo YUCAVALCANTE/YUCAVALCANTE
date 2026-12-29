@@ -100,6 +100,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Fox.fin**](https://github.com/YUCAVALCANTE/fox-fin) · [play](https://yucavalcante.com/fox-fin/) | Financial modelling and Excel (Studio Experience, track 10 · Finance) | Published |
 | [**Lynx.ai**](https://github.com/YUCAVALCANTE/lynx-ai) · [play](https://yucavalcante.com/lynx-ai/) | Critical use of AI at work: briefs, context, checking numbers and sources, privacy and human review (Studio Experience, track 07 · Digital work) | Published |
 | [**Squirrel.sheet**](https://github.com/YUCAVALCANTE/squirrel-sheet) · [play](https://yucavalcante.com/squirrel-sheet/) | Spreadsheets: Excel and Google Sheets (Studio Experience, track 08 · Analysis and visualisation) | Published |
+| [**Honeybee.auto**](https://github.com/YUCAVALCANTE/honeybee-auto) · [play](https://yucavalcante.com/honeybee-auto/) | Process automation without coding: mapping the process first, triggers, rules, webhooks and APIs, errors, retries and duplicates, access and data protection, and measuring the gain (Studio Experience, track 07 · Digital work) | Published |
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [play](https://yucavalcante.com/capybara-digital/) | Basic computer skills and safe digital life, for people starting from zero (Studio Experience, track 07 · Digital work) | Published |
 | [**Otter.ops**](https://github.com/YUCAVALCANTE/otter-ops) · [play](https://yucavalcante.com/otter-ops/) | Project and process management: scope, critical path, risk, Scrum and Kanban, Lean and bottlenecks, on ten simulated management tools (Studio Experience, track 09 · Product and design) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, track 10 · Finance) | Published |
@@ -108,7 +109,6 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Bear.price**](https://github.com/YUCAVALCANTE/bear-price) · [play](https://yucavalcante.com/bear-price/) | Pricing for small sellers: recipe costing, margin, fees, break-even and price lists, in a bear’s bakery (Studio Experience, track 10 · Finance) | Published |
 | [**Sloth.invest**](https://github.com/YUCAVALCANTE/sloth-invest) · [play](https://yucavalcante.com/sloth-invest/) | Investing for beginners: compound interest, inflation, risk, fixed income, stocks, funds, fees and taxes, with a crocheted sloth and no recommendations (Studio Experience, track 10 · Finance) | Published |
 | [**Hedgehog.risk**](https://github.com/YUCAVALCANTE/hedgehog-risk) · [play](https://yucavalcante.com/hedgehog-risk/) | Risk, insurance and scams: risk maps, savings buffers, reading a policy, Pix scams, pyramid schemes, getting money back and backups, with a hedgehog made of thread and pins (Studio Experience, track 10 · Finance) | Published |
-| [1 more game](https://yucavalcante.com/code-fauna/#o-que-vem) | Process automation | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 
