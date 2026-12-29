@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 45 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 31 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 14 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 46 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 31 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 15 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -105,6 +105,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, track 10 · Finance) | Published |
 | [**Bear.price**](https://github.com/YUCAVALCANTE/bear-price) · [play](https://yucavalcante.com/bear-price/) | Pricing for small sellers: recipe costing, margin, fees, break-even and price lists, in a bear’s bakery (Studio Experience, track 10 · Finance) | Published |
 | [**Sloth.invest**](https://github.com/YUCAVALCANTE/sloth-invest) · [play](https://yucavalcante.com/sloth-invest/) | Investing for beginners: compound interest, inflation, risk, fixed income, stocks, funds, fees and taxes, with a crocheted sloth and no recommendations (Studio Experience, track 10 · Finance) | Published |
+| [**Hedgehog.risk**](https://github.com/YUCAVALCANTE/hedgehog-risk) · [play](https://yucavalcante.com/hedgehog-risk/) | Risk, insurance and scams: risk maps, savings buffers, reading a policy, Pix scams, pyramid schemes, getting money back and backups, with a hedgehog made of thread and pins (Studio Experience, track 10 · Finance) | Published |
 | [1 more game](https://yucavalcante.com/code-fauna/#o-que-vem) | Process automation | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
