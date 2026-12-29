@@ -101,9 +101,10 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [play](https://yucavalcante.com/capybara-digital/) | Basic computer skills and safe digital life, for people starting from zero (Studio Experience, track 07 · Digital work) | Published |
 | [**Otter.ops**](https://github.com/YUCAVALCANTE/otter-ops) · [play](https://yucavalcante.com/otter-ops/) | Project and process management: scope, critical path, risk, Scrum and Kanban, Lean and bottlenecks, on ten simulated management tools (Studio Experience, track 09 · Product and design) | Published |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [play](https://yucavalcante.com/penguin-money/) | Financial literacy (Studio Experience, track 10 · Finance) | Published |
+| [**Bowerbird.viz**](https://github.com/YUCAVALCANTE/bowerbird-viz) · [play](https://yucavalcante.com/bowerbird-viz/) | Data visualisation without coding: choosing the measure, the form and the scale, honest axes, uncertainty and storytelling, with a satin bowerbird arranging real objects on a table (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [play](https://yucavalcante.com/centipede-chain/) | Blockchain without coding (Studio Experience, track 10 · Finance) | Published |
 | [**Bear.price**](https://github.com/YUCAVALCANTE/bear-price) · [play](https://yucavalcante.com/bear-price/) | Pricing for small sellers: recipe costing, margin, fees, break-even and price lists, in a bear’s bakery (Studio Experience, track 10 · Finance) | Published |
-| [2 more games](https://yucavalcante.com/code-fauna/#o-que-vem) | Automation and data visualisation | Design written, coming later |
+| [1 more game](https://yucavalcante.com/code-fauna/#o-que-vem) | Process automation | Design written, coming later |
 
 **Applied research** · five larger projects, six months each
 

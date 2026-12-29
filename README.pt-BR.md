@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 40 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 28 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 12 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 44 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 31 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 13 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -85,10 +85,13 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Heron.arch**](https://github.com/YUCAVALCANTE/heron-arch) · [jogar](https://yucavalcante.com/heron-arch/) | Arquitetura de software: trade-offs, modularidade, resiliência, DDD e ADRs | Publicado |
 | [**Koala.app**](https://github.com/YUCAVALCANTE/koala-app) · [jogar](https://yucavalcante.com/koala-app/) | Desenvolvimento mobile com Flutter e Dart | Publicado |
 | [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [jogar](https://yucavalcante.com/termite-cicd/) | DevOps e CI/CD | Publicado |
+| [**Collie.dev**](https://github.com/YUCAVALCANTE/collie-dev) · [jogar](https://yucavalcante.com/collie-dev/) | Programar com agentes de IA: pedidos claros, leitura de diffs, testes, permissões e a hora de dizer não, com um border collie numa fazenda de giz em lousa | Publicado |
 | [**Elephant.gov**](https://github.com/YUCAVALCANTE/elephant-gov) · [jogar](https://yucavalcante.com/elephant-gov/) | Governança de dados | Publicado |
 | [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [jogar](https://yucavalcante.com/turtle-geo/) | Geoprocessamento com Python | Publicado |
 | [**Falcon.cloud**](https://github.com/YUCAVALCANTE/falcon-cloud) · [jogar](https://yucavalcante.com/falcon-cloud/) | Computação em nuvem e sistemas distribuídos | Publicado |
 | [**Firefly.ino**](https://github.com/YUCAVALCANTE/firefly-ino) · [jogar](https://yucavalcante.com/firefly-ino/) | Eletrônica e Arduino | Publicado |
+| [**Eel.grid**](https://github.com/YUCAVALCANTE/eel-grid) · [jogar](https://yucavalcante.com/eel-grid/) | Energia elétrica e redes inteligentes: conta de luz, proteção, painéis solares, baterias, horário de pico e microrredes, com um poraquê numa vila de igapó | Publicado |
+| [**Starling.vec**](https://github.com/YUCAVALCANTE/starling-vec) · [jogar](https://yucavalcante.com/starling-vec/) | Bancos de dados vetoriais por dentro: embeddings, distâncias, IVF, HNSW, quantização e pgvector, com um estorninho pintado em sumi-ê | Publicado |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [jogar](https://yucavalcante.com/morpho-ux/) | Design de interfaces e experiência (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [jogar](https://yucavalcante.com/owl-bi/) | Business Intelligence e modelagem de dados (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Chameleon.product**](https://github.com/YUCAVALCANTE/chameleon-product) · [jogar](https://yucavalcante.com/chameleon-product/) | Gestão de produtos digitais: descoberta, métricas, priorização com RICE, testes A/B e economia da unidade (Studio Experience, trilha 09 · Produto e design) | Publicado |
@@ -98,8 +101,10 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Capybara.digital**](https://github.com/YUCAVALCANTE/capybara-digital) · [jogar](https://yucavalcante.com/capybara-digital/) | Informática básica e vida digital segura, para quem começa do zero (Studio Experience, trilha 07 · Trabalho digital) | Publicado |
 | [**Otter.ops**](https://github.com/YUCAVALCANTE/otter-ops) · [jogar](https://yucavalcante.com/otter-ops/) | Gestão de projetos e processos: escopo, caminho crítico, riscos, Scrum e Kanban, Lean e gargalos, em dez aparelhos de gestão simulados (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Penguin.money**](https://github.com/YUCAVALCANTE/penguin-money) · [jogar](https://yucavalcante.com/penguin-money/) | Educação financeira (Studio Experience, trilha 10 · Finanças) | Publicado |
+| [**Bowerbird.viz**](https://github.com/YUCAVALCANTE/bowerbird-viz) · [jogar](https://yucavalcante.com/bowerbird-viz/) | Visualização de dados sem programar: escolher a medida, a forma e a escala, eixos honestos, incerteza e narrativa, com um pássaro-cetim que arruma objetos reais na mesa (Studio Experience, trilha 08 · Análise e visualização) | Publicado |
 | [**Centipede.chain**](https://github.com/YUCAVALCANTE/centipede-chain) · [jogar](https://yucavalcante.com/centipede-chain/) | Blockchain sem programar (Studio Experience, trilha 10 · Finanças) | Publicado |
-| [Mais 2 jogos](https://yucavalcante.com/code-fauna/#o-que-vem) | Automação e visualização de dados | Roteiro escrito, chegam depois |
+| [**Bear.price**](https://github.com/YUCAVALCANTE/bear-price) · [jogar](https://yucavalcante.com/bear-price/) | Precificação: do custo à tabela de preços, na padaria do urso Gabriel (Studio Experience, trilha 10 · Finanças) | Publicado |
+| [Mais 1 jogo](https://yucavalcante.com/code-fauna/#o-que-vem) | Automação de processos | Roteiro escrito, chega depois |
 
 **Pesquisa aplicada** · cinco projetos maiores, seis meses cada
 
