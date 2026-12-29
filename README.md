@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 41 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 28 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 13 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 42 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 29 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 13 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -85,6 +85,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Heron.arch**](https://github.com/YUCAVALCANTE/heron-arch) · [play](https://yucavalcante.com/heron-arch/) | Software architecture: trade-offs, modularity, resilience, DDD and ADRs | Published |
 | [**Koala.app**](https://github.com/YUCAVALCANTE/koala-app) · [play](https://yucavalcante.com/koala-app/) | Mobile development with Flutter and Dart | Published |
 | [**Termite.cicd**](https://github.com/YUCAVALCANTE/termite-cicd) · [play](https://yucavalcante.com/termite-cicd/) | DevOps and CI/CD | Published |
+| [**Collie.dev**](https://github.com/YUCAVALCANTE/collie-dev) · [play](https://yucavalcante.com/collie-dev/) | Coding with AI agents: briefs, reading diffs, tests, permissions and saying no, with a border collie on a chalkboard farm | Published |
 | [**Elephant.gov**](https://github.com/YUCAVALCANTE/elephant-gov) · [play](https://yucavalcante.com/elephant-gov/) | Data governance | Published |
 | [**Turtle.geo**](https://github.com/YUCAVALCANTE/turtle-geo) · [play](https://yucavalcante.com/turtle-geo/) | Geospatial analysis with Python | Published |
 | [**Falcon.cloud**](https://github.com/YUCAVALCANTE/falcon-cloud) · [play](https://yucavalcante.com/falcon-cloud/) | Cloud computing and distributed systems | Published |
