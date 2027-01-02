@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 53 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 37 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 16 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 54 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 38 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 16 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -74,6 +74,8 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [play](https://yucavalcante.com/octopus-alg/) | Algorithms and data structures | Published |
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [play](https://yucavalcante.com/beaver-flow/) | Data engineering | Published |
 | [**Raccoon.ml**](https://github.com/YUCAVALCANTE/raccoon-ml) · [play](https://yucavalcante.com/raccoon-ml/) | Classic machine learning with Python | Published |
+| [**Lyrebird.nlp**](https://github.com/YUCAVALCANTE/lyrebird-nlp) · [play](https://yucavalcante.com/lyrebird-nlp/) | NLP and text mining: TF-IDF, sentiment, topics, Word2Vec and BERT, with real Python in the browser, in a print shop run by a lyrebird made of movable type | Published |
+| [**Magpie.rec**](https://github.com/YUCAVALCANTE/magpie-rec) · [play](https://yucavalcante.com/magpie-rec/) | Recommender systems: Apriori, collaborative filtering, SVD, ALS, BPR, ranking metrics, two towers and bandits, with real Python in the browser, in a record shop run by a magpie made of vinyl sleeves | Published |
 | [**Axolotl.dl**](https://github.com/YUCAVALCANTE/axolotl-dl) · [play](https://yucavalcante.com/axolotl-dl/) | Deep learning and neural networks | Published |
 | [**Orca.ml**](https://github.com/YUCAVALCANTE/orca-ml) · [play](https://yucavalcante.com/orca-ml/) | MLOps and LLMOps: putting AI models into production and keeping them there | Published |
 | [**Meerkat.bot**](https://github.com/YUCAVALCANTE/meerkat-bot) · [play](https://yucavalcante.com/meerkat-bot/) | AI applications, RAG and agents with Python | Published |
@@ -95,6 +97,8 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Starling.vec**](https://github.com/YUCAVALCANTE/starling-vec) · [play](https://yucavalcante.com/starling-vec/) | Vector databases from the inside: embeddings, distance measures, IVF, HNSW, quantization and pgvector, with a starling painted in sumi-e ink | Published |
 | [**Platypus.bio**](https://github.com/YUCAVALCANTE/platypus-bio) · [play](https://yucavalcante.com/platypus-bio/) | Bioinformatics and DNA: reading sequences, FASTA and FASTQ in Python, alignment (Needleman-Wunsch, Smith-Waterman), BLAST, trees and variants, with real sequences and a platypus (track 04 · Data) | Published |
 | [**Peacock.r**](https://github.com/YUCAVALCANTE/peacock-r) · [play](https://yucavalcante.com/peacock-r/) | R for data analysis: tidy data, dplyr, joins, ggplot2, linear models, purrr, testthat, Quarto and renv, with R running in the browser and a peacock (track 04 · Data) | Published |
+| [**Pangolin.db**](https://github.com/YUCAVALCANTE/pangolin-db) · [play](https://yucavalcante.com/pangolin-db/) | NoSQL databases: MongoDB, Redis, Cassandra and Neo4j, with four databases running in the browser and a pangolin made of stone mosaic | Published |
+| [**Groundhog.cast**](https://github.com/YUCAVALCANTE/groundhog-cast) · [play](https://yucavalcante.com/groundhog-cast/) | Time series forecasting: Holt-Winters, ARIMA, Prophet and LightGBM, testing on several dates, with a groundhog in a pop-up book | Published |
 | [**Morpho.ux**](https://github.com/YUCAVALCANTE/morpho-ux) · [play](https://yucavalcante.com/morpho-ux/) | Interface and experience design (Studio Experience, track 09 · Product and design) | Published |
 | [**Owl.bi**](https://github.com/YUCAVALCANTE/owl-bi) · [play](https://yucavalcante.com/owl-bi/) | Business Intelligence and data modeling (Studio Experience, track 08 · Analysis and visualisation) | Published |
 | [**Chameleon.product**](https://github.com/YUCAVALCANTE/chameleon-product) · [play](https://yucavalcante.com/chameleon-product/) | Digital product management: discovery, metrics, RICE prioritization, A/B tests and unit economics (Studio Experience, track 09 · Product and design) | Published |
