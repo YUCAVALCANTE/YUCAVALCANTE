@@ -57,7 +57,7 @@ Escrevo a série **IA sem mágica** no [Medium](https://medium.com/@yucavalcante
 
 Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e critérios de aceite no GitHub. Calendário revisado em dez/2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 53 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 37 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 16 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [página](https://yucavalcante.com/code-fauna/) · 54 jogos gratuitos, bilíngues (PT/EN) e open source para aprender tecnologia jogando: em dez trilhas: 38 em seis trilhas de cursos (fundamentos computacionais, programação, engenharia de software, dados, IA, e infraestrutura e dispositivos) e 16 Studio Experiences em quatro trilhas (trabalho digital, análise e visualização, produto e design, e finanças), cada um com seu mascote e sua linguagem artística. *Different worlds. Different languages. One journey.*
 
 | Jogo | O que ensina | Situação |
 |---|---|---|
@@ -74,6 +74,7 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Octopus.alg**](https://github.com/YUCAVALCANTE/octopus-alg) · [jogar](https://yucavalcante.com/octopus-alg/) | Algoritmos e estruturas de dados | Publicado |
 | [**Beaver.flow**](https://github.com/YUCAVALCANTE/beaver-flow) · [jogar](https://yucavalcante.com/beaver-flow/) | Engenharia de dados | Publicado |
 | [**Raccoon.ml**](https://github.com/YUCAVALCANTE/raccoon-ml) · [jogar](https://yucavalcante.com/raccoon-ml/) | Machine learning clássico com Python | Publicado |
+| [**Magpie.rec**](https://github.com/YUCAVALCANTE/magpie-rec) · [jogar](https://yucavalcante.com/magpie-rec/) | Sistemas de recomendação: Apriori, filtragem colaborativa, SVD, ALS, BPR, métricas de ranking, duas torres e bandits, com Python de verdade no navegador, na loja de discos de uma pega feita de capas de vinil | Publicado |
 | [**Axolotl.dl**](https://github.com/YUCAVALCANTE/axolotl-dl) · [jogar](https://yucavalcante.com/axolotl-dl/) | Deep learning e redes neurais | Publicado |
 | [**Orca.ml**](https://github.com/YUCAVALCANTE/orca-ml) · [jogar](https://yucavalcante.com/orca-ml/) | MLOps e LLMOps: colocar e manter modelos de IA no ar | Publicado |
 | [**Meerkat.bot**](https://github.com/YUCAVALCANTE/meerkat-bot) · [jogar](https://yucavalcante.com/meerkat-bot/) | Aplicações com IA, RAG e agentes, com Python | Publicado |
