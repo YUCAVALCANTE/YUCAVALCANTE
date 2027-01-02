@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 54 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 38 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 16 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 55 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 39 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 16 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
@@ -115,6 +115,7 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Sloth.invest**](https://github.com/YUCAVALCANTE/sloth-invest) · [play](https://yucavalcante.com/sloth-invest/) | Investing for beginners: compound interest, inflation, risk, fixed income, stocks, funds, fees and taxes, with a crocheted sloth and no recommendations (Studio Experience, track 10 · Finance) | Published |
 | [**Hedgehog.risk**](https://github.com/YUCAVALCANTE/hedgehog-risk) · [play](https://yucavalcante.com/hedgehog-risk/) | Risk, insurance and scams: risk maps, savings buffers, reading a policy, Pix scams, pyramid schemes, getting money back and backups, with a hedgehog made of thread and pins (Studio Experience, track 10 · Finance) | Published |
 | [**Bat.a11y**](https://github.com/YUCAVALCANTE/bat-a11y) · [play](https://yucavalcante.com/bat-a11y/) | Digital accessibility: semantic HTML, contrast, keyboard, alt text, forms, ARIA, captions, plain language and WCAG 2.2, fixing real pages in the browser with a fruit bat made of embossed paper (Studio Experience, track 09 · Product and design) | Published |
+| [**Rat.rl**](https://github.com/YUCAVALCANTE/rat-rl) · [play](https://yucavalcante.com/rat-rl/) | Reinforcement learning with Python: bandits, Bellman, Monte Carlo, SARSA, Q-learning, DQN, PPO, MCTS, reward hacking and RLHF, training agents on the spot in an old pinball arcade (track 05 · Artificial intelligence) | Published |
 
 **Applied research** · five larger projects, six months each
 
