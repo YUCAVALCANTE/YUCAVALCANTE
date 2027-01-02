@@ -37,7 +37,7 @@ from brasil import Pessoa
 
 yury = Pessoa(
     nome="Yury Cavalcante",
-    desde=2007,
+    trabalha_desde=2007,
     atua_em="gestão + ciência de dados",
     estuda=["bancos de dados", "IA aplicada", "mercado"],
     escreve="IA sem mágica",
