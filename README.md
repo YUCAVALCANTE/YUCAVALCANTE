@@ -14,8 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://yucavalcante.com"><img src="https://img.shields.io/badge/Portfolio-yucavalcante.com-cf2a15?style=flat"></a>
-  <a href="https://www.linkedin.com/in/yucavalcante/"><img src="https://img.shields.io/badge/LinkedIn-yucavalcante-151515?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://yucavalcante.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-cf2a15?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/yucavalcante/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge"></a>
+  <a href="https://medium.com/@yucavalcante"><img alt="Medium" src="https://img.shields.io/badge/Medium-edb02f?style=for-the-badge&logo=medium&logoColor=151515"></a>
+  <a href="https://www.credly.com/users/yucavalcante"><img alt="Credly" src="https://img.shields.io/badge/Credly-a8bcb3?style=for-the-badge"></a>
 </p>
 
 <picture>
@@ -25,9 +27,36 @@
 
 ### About me
 
-I work where **management meets data science**: turning public and business data into models that answer real questions, with rigorous evaluation, explainability and production-ready code.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/retrato-escuro.svg">
+  <img src="assets/retrato-claro.svg" alt="Yury Cavalcante" align="right" width="32%">
+</picture>
 
-I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://medium.com/@yucavalcante), and about ML, visualization and forecasting on [LinkedIn](https://www.linkedin.com/in/yucavalcante/). Every article has its code open here, and the most recent projects run right in the browser.
+```python
+from brazil import Person
+
+yury = Person(
+    name="Yury Cavalcante",
+    since=2007,
+    works_at="where management meets data science",
+    studies=["databases", "applied AI", "market intelligence"],
+    writes="IA sem mágica",  # AI without magic
+    magic=False,
+)
+yury.keep_moving_forward()
+```
+
+<br clear="right">
+
+- I work where **management meets data science**: turning public and business data into models that answer real questions, with rigorous evaluation, explainability and production-ready code.
+- I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://medium.com/@yucavalcante), and about ML, visualization and forecasting on [LinkedIn](https://www.linkedin.com/in/yucavalcante/).
+- Every article has its code open here, and the most recent projects run right in the browser.
+- Languages: **Portuguese** (native) · **English** (full professional) · **Spanish** (elementary)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atividade-escuro.svg">
+  <img src="assets/atividade-claro.svg" alt="GitHub activity over the last year: 3D contribution calendar, totals and main languages" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-02-escuro.svg">
@@ -36,7 +65,19 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 ### Featured projects
 
-> Every project is end to end, with real data, serious evaluation and a README written as a report. The last one, without a link, is under construction.
+> Every project is end to end, with real data, serious evaluation and a README written as a report. The details also list the next one, under construction.
+
+<p align="center">
+  <a href="https://yucavalcante.com/voos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-01-escuro.svg"><img src="assets/projeto-01-claro.svg" alt="Flight delays in Brazil" width="49%"></picture></a>
+  <a href="https://yucavalcante.com/agente-revoada/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-02-escuro.svg"><img src="assets/projeto-02-claro.svg" alt="How an AI sees a game and decides where to click" width="49%"></picture></a>
+  <a href="https://yucavalcante.com/algoritmos-geneticos/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-03-escuro.svg"><img src="assets/projeto-03-claro.svg" alt="Cars nobody designed: genetic algorithms" width="49%"></picture></a>
+  <a href="https://yucavalcante.com/llm-por-dentro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-04-escuro.svg"><img src="assets/projeto-04-claro.svg" alt="LLMs don’t think in words" width="49%"></picture></a>
+  <a href="https://yucavalcante.com/rag-na-pratica/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-05-escuro.svg"><img src="assets/projeto-05-claro.svg" alt="RAG in practice: with and without RAG" width="49%"></picture></a>
+  <a href="https://yucavalcante.com/comercio-exterior-brasileiro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-06-escuro.svg"><img src="assets/projeto-06-claro.svg" alt="Brazilian foreign trade to 2030" width="49%"></picture></a>
+</p>
+
+<details>
+<summary>Details of each project</summary>
 
 | Project | Area | Highlights |
 |---|---|---|
@@ -47,6 +88,8 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 | [**RAG in practice: with and without RAG**](https://github.com/YUCAVALCANTE/rag-na-pratica) · [demo](https://yucavalcante.com/rag-na-pratica/) | LLMs / RAG | Same model with and without RAG on 176 questions (SQuAD, Kaggle): accuracy from 7% to 58% · BM25 × embeddings × hybrid + reranker (recall@3 of 93%) · relevance gate (correct refusals outside the base from 12% to 92%) · when not to use RAG (counting: 0% × 100%) · tests and CI |
 | [**Brazilian foreign trade to 2030**](https://github.com/YUCAVALCANTE/comercio-exterior-brasileiro) · [dashboard](https://yucavalcante.com/comercio-exterior-brasileiro/) · [airports](https://yucavalcante.com/comercio-exterior-brasileiro/?visao=aeroportos) | Time series and Data Engineering | Comex Stat since 1997 · seasonal naive vs. Holt-Winters vs. log-linear under time-based validation · empirical ranges to 2030 · DuckDB + dbt · Streamlit |
 | **Forecasting with external data** | Deep Learning | PyTorch · LSTM and temporal Transformer vs. classical models · time-based validation · uncertainty intervals |
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/secao-03-escuro.svg">
@@ -202,29 +245,53 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 
 ### Stack
 
-![Python](https://img.shields.io/badge/Python-151515?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-151515?style=flat&logo=pandas&logoColor=white)
-![Polars](https://img.shields.io/badge/Polars-151515?style=flat&logo=polars&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-151515?style=flat&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-151515?style=flat&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-151515?style=flat&logo=huggingface&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-151515?style=flat&logo=onnx&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=flat&logo=javascript&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-151515?style=flat&logo=mlflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-151515?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-151515?style=flat&logo=docker&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-151515?style=flat&logo=duckdb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-151515?style=flat&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-151515?style=flat&logo=powerbi&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-151515?style=flat&logo=dbt&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-151515?style=flat&logo=snowflake&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-151515?style=flat&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-151515?style=flat&logo=microsoftexcel&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-151515?style=flat)
-![Streamlit](https://img.shields.io/badge/Streamlit-151515?style=flat&logo=streamlit&logoColor=white)
-![Pyodide](https://img.shields.io/badge/Pyodide-151515?style=flat&logo=webassembly&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-151515?style=flat&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-151515?style=flat&logo=githubactions&logoColor=white)
-![PyPI](https://img.shields.io/badge/PyPI-151515?style=flat&logo=pypi&logoColor=white)
+**Languages and data**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-cf2a15?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-cf2a15?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-cf2a15?style=for-the-badge&logo=javascript&logoColor=white">
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-cf2a15?style=for-the-badge&logo=pandas&logoColor=white">
+  <img alt="Polars" src="https://img.shields.io/badge/Polars-cf2a15?style=for-the-badge&logo=polars&logoColor=white">
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-cf2a15?style=for-the-badge&logo=duckdb&logoColor=white">
+  <img alt="dbt" src="https://img.shields.io/badge/dbt-cf2a15?style=for-the-badge&logo=dbt&logoColor=white">
+  <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-cf2a15?style=for-the-badge&logo=snowflake&logoColor=white">
+</p>
+
+**Machine learning and AI**
+
+<p>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-a8bcb3?style=for-the-badge&logo=scikitlearn&logoColor=151515">
+  <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-a8bcb3?style=for-the-badge">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-a8bcb3?style=for-the-badge&logo=pytorch&logoColor=151515">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-a8bcb3?style=for-the-badge&logo=huggingface&logoColor=151515">
+  <img alt="ONNX" src="https://img.shields.io/badge/ONNX-a8bcb3?style=for-the-badge&logo=onnx&logoColor=151515">
+  <img alt="MLflow" src="https://img.shields.io/badge/MLflow-a8bcb3?style=for-the-badge&logo=mlflow&logoColor=151515">
+</p>
+
+**BI and dashboards**
+
+<p>
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-edb02f?style=for-the-badge&logo=powerbi&logoColor=151515">
+  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-edb02f?style=for-the-badge&logo=tableau&logoColor=151515">
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-edb02f?style=for-the-badge&logo=microsoftexcel&logoColor=151515">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-edb02f?style=for-the-badge&logo=streamlit&logoColor=151515">
+</p>
+
+**Engineering and delivery**
+
+<p>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-151515?style=for-the-badge&logo=fastapi&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-151515?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Pyodide" src="https://img.shields.io/badge/Pyodide-151515?style=for-the-badge&logo=webassembly&logoColor=white">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-151515?style=for-the-badge&logo=pytest&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-151515?style=for-the-badge&logo=githubactions&logoColor=white">
+  <img alt="PyPI" src="https://img.shields.io/badge/PyPI-151515?style=for-the-badge&logo=pypi&logoColor=white">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cobra-escuro.svg">
+  <img src="assets/cobra-claro.svg" alt="A snake eating the last year of contributions" width="100%">
+</picture>
 
 <p align="center"><b>Keep moving forward.</b></p>
