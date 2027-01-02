@@ -57,7 +57,7 @@ I write the series **IA sem mágica** (*AI without magic*) on [Medium](https://m
 
 Four lines of work, open from day one: proposal, architecture, roadmap and acceptance criteria on GitHub. Schedule revised in Dec 2026.
 
-**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 49 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 34 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 15 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
+**[Code Fauna](https://github.com/YUCAVALCANTE/code-fauna)** · [page](https://yucavalcante.com/code-fauna/) · 51 free, bilingual (PT/EN) open-source games to learn technology by playing: in ten tracks: 36 across six course tracks (computational foundations, programming, software engineering, data, AI, and infrastructure and devices) and 15 Studio Experiences in four tracks (digital work, analysis and visualisation, product and design, and finance), each with its own mascot and art style. *Different worlds. Different languages. One journey.*
 
 | Game | What it teaches | Status |
 |---|---|---|
