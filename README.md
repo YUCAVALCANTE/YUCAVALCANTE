@@ -37,7 +37,7 @@ from brazil import Person
 
 yury = Person(
     name="Yury Cavalcante",
-    since=2007,
+    working_since=2007,
     works_at="where management meets data science",
     studies=["databases", "applied AI", "market intelligence"],
     writes="IA sem mágica",  # AI without magic
