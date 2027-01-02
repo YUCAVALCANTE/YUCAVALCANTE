@@ -161,20 +161,42 @@ Four lines of work, open from day one: proposal, architecture, roadmap and accep
 | [**Bat.a11y**](https://github.com/YUCAVALCANTE/bat-a11y) · [play](https://yucavalcante.com/bat-a11y/) | Digital accessibility: semantic HTML, contrast, keyboard, alt text, forms, ARIA, captions, plain language and WCAG 2.2, fixing real pages in the browser with a fruit bat made of embossed paper (Studio Experience, track 09 · Product and design) | Published |
 | [**Rat.rl**](https://github.com/YUCAVALCANTE/rat-rl) · [play](https://yucavalcante.com/rat-rl/) | Reinforcement learning with Python: bandits, Bellman, Monte Carlo, SARSA, Q-learning, DQN, PPO, MCTS, reward hacking and RLHF, training agents on the spot in an old pinball arcade (track 05 · Artificial intelligence) | Published |
 
-**Applied research** · five larger projects, six months each
+**[Project Pantheon](https://yucavalcante.com/?lang=en#pantheon)** · seventeen applied research projects, from space to the restaurant table. Each one starts from its own question, with the code open or on its way to being open. Five are already running or in testing:
 
-| Project | What it investigates | Period |
+| Project | The question | Status |
 |---|---|---|
-| [**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [page](https://yucavalcante.com/project-daedalus/) | How delays propagate in aviation: temporal graphs, ML (XGBoost to GNN) and simulation on BTS and ANAC data | Jan–Jun 2027 |
-| [**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [page](https://yucavalcante.com/project-veritas/) | How retractions propagate through the scientific literature: evidence graph, citation NLP and verifiable RAG | Jul–Dec 2027 |
-| [**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [page](https://yucavalcante.com/project-horizon/) | Walking routes adapted to each person: pedestrian graph, sidewalk barriers and multi-criteria routing (São Paulo) | Jan–Jun 2028 |
-| [**Project Argus**](https://github.com/YUCAVALCANTE/project-argus) · [page](https://yucavalcante.com/project-argus/) | Public procurement (PNCP, Brazil): entity resolution, comparable items and reference prices with evidence for human review | Jul–Dec 2028 |
-| [**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [page](https://yucavalcante.com/project-gaia/) | Flood forecasting in Brazilian river basins: river topology, LSTM/MC-LSTM and probabilistic forecasting | Jan–Jun 2029 |
+| [**Asteria**](https://yucavalcante.com/project-asteria/) · [code](https://github.com/YUCAVALCANTE/project-asteria) | How do you find planets in starlight? A laboratory with real Kepler and TESS observations, where you simulate a planet and test whether the detector finds it | Live |
+| [**Resonance**](https://yucavalcante.com/project-resonance/) · [code](https://github.com/YUCAVALCANTE/project-resonance) | When US banks fall, what happens to the Brazilian stock market and the dollar? On the 37 days with drops of 5% or more, the Ibovespa fell on 34 | Live |
+| [**Aurora**](https://yucavalcante.com/project-aurora/) · [tonight](https://yucavalcante.com/project-aurora/hoje/) · [code](https://github.com/YUCAVALCANTE/project-aurora) | Will precision GPS shake tonight? A neural network built for 54 Brazilian cities, right on 84 of every 100 nights it had never seen | Live, daily forecast |
+| [**Entrelinha**](https://yucavalcante.com/entrelinha/) | What does this work of art say? You photograph the painting, and each sentence points to a detail, with its sources | In testing |
+| [**Respingo**](https://yucavalcante.com/respingo/) | Does this wine suit the food and the weather? The label photo is read on the phone itself, even offline | In closed testing |
+
+The other twelve follow a schedule, one every six months, from 2027 to 2032:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pesquisa-escuro.svg">
-  <img src="assets/pesquisa-claro.svg" alt="Timeline: Daedalus (Jan–Jun 2027), Veritas (Jul–Dec 2027), Horizon (Jan–Jun 2028), Argus (Jul–Dec 2028) and Gaia (Jan–Jun 2029)" width="100%">
+  <img src="assets/pesquisa-claro.svg" alt="Pantheon timeline: Daedalus (Jan–Jun 2027), Veritas (Jul–Dec 2027), Horizon (Jan–Jun 2028), Argus (Jul–Dec 2028), Gaia (Jan–Jun 2029), Icarus (Jul–Dec 2029), Hermes (Jan–Jun 2030), Metropolis (Jul–Dec 2030), Poseidon (Jan–Jun 2031), Helios (Jul–Dec 2031), Janus (Jan–Jun 2032), Hephaestus (Jul–Dec 2032)" width="100%">
 </picture>
+
+<details>
+<summary>What each of the twelve investigates</summary>
+
+| Project | What it investigates | Period |
+|---|---|---|
+| [**Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [page](https://yucavalcante.com/project-daedalus/) | How delays propagate in aviation: temporal graphs, ML (XGBoost to GNN) and simulation on BTS and ANAC data | Jan–Jun 2027 |
+| [**Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [page](https://yucavalcante.com/project-veritas/) | How retractions propagate through the scientific literature: evidence graph, citation NLP and verifiable RAG | Jul–Dec 2027 |
+| [**Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [page](https://yucavalcante.com/project-horizon/) | Walking routes adapted to each person: pedestrian graph, sidewalk barriers and multi-criteria routing (São Paulo) | Jan–Jun 2028 |
+| [**Argus**](https://github.com/YUCAVALCANTE/project-argus) · [page](https://yucavalcante.com/project-argus/) | Public procurement (PNCP, Brazil): entity resolution, comparable items and reference prices with evidence for human review | Jul–Dec 2028 |
+| [**Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [page](https://yucavalcante.com/project-gaia/) | Flood forecasting in Brazilian river basins: river topology, LSTM/MC-LSTM and probabilistic forecasting | Jan–Jun 2029 |
+| [**Icarus**](https://github.com/YUCAVALCANTE/project-icarus) · [page](https://yucavalcante.com/project-icarus/) | Queues, free time and revenue at airports: discrete-event simulation and quantile regression to estimate waiting times | Jul–Dec 2029 |
+| [**Hermes**](https://github.com/YUCAVALCANTE/project-hermes) · [page](https://yucavalcante.com/project-hermes/) | Where cargo goes when a port loses capacity: minimum-cost flow and gradient boosting volume forecasts | Jan–Jun 2030 |
+| [**Metropolis**](https://github.com/YUCAVALCANTE/project-metropolis) · [page](https://yucavalcante.com/project-metropolis/) | Waiting and crowding on São Paulo buses: timetable graph, boarding simulation and count models | Jul–Dec 2030 |
+| [**Poseidon**](https://github.com/YUCAVALCANTE/project-poseidon) · [page](https://yucavalcante.com/project-poseidon/) | Ocean currents and drift: Runge–Kutta and trajectory ensembles, measured against real drifters | Jan–Jun 2031 |
+| [**Helios**](https://github.com/YUCAVALCANTE/project-helios) · [page](https://yucavalcante.com/project-helios/) | Sun, wind and the evening peak in Brazil’s power system: quantile forecasts and hour-by-hour scenarios | Jul–Dec 2031 |
+| [**Janus**](https://github.com/YUCAVALCANTE/project-janus) · [page](https://yucavalcante.com/project-janus/) | Recessions with the data available at each date, before revisions: logistic regression and calibrated trees | Jan–Jun 2032 |
+| [**Hephaestus**](https://github.com/YUCAVALCANTE/project-hephaestus) · [page](https://yucavalcante.com/project-hephaestus/) | Crystal stiffness by direction: atomistic simulation and the elastic tensor | Jul–Dec 2032 |
+
+</details>
 
 **[Open Data Engineering Toolkit](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit)** · ten small Python packages, one every one or two weeks (Dec 2026 to Apr 2027), each with its own tests and PyPI release. Six are on PyPI. [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) validates Brazilian CPF and CNPJ IDs, including the new alphanumeric CNPJ, in batch (CSV and Parquet), with a code scanner and a migration audit · [PyPI](https://pypi.org/project/ode-alfa/) v0.3.0. [`parqlens`](https://github.com/YUCAVALCANTE/parqlens) detects schema mismatches across Parquet partitions before they break the pipeline · [PyPI](https://pypi.org/project/parqlens/) v0.1.0. [`cnpjmatch`](https://github.com/YUCAVALCANTE/cnpjmatch) links Brazilian businesses across registries when the CNPJ is missing or inconsistent, and sends uncertain pairs to human review · [PyPI](https://pypi.org/project/cnpjmatch/) v0.1.0. [`cnaescout`](https://github.com/YUCAVALCANTE/cnaescout) suggests CNAE codes from activity descriptions, offline, with the official text behind each suggestion · [PyPI](https://pypi.org/project/cnaescout/) v0.1.0. [`tablepact`](https://github.com/YUCAVALCANTE/tablepact) blocks inconsistent CSV and Parquet files with versioned data contracts · [PyPI](https://pypi.org/project/tablepact/) v0.1.0. In alpha: [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) compares two versions of a dataset by key (inserted, removed and changed rows) · [PyPI](https://pypi.org/project/deltadiff/) 0.1.0a3.
 

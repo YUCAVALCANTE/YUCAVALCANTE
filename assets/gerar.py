@@ -120,32 +120,41 @@ def cartao(n: int, cor: str, textos: tuple, c: dict) -> str:
 '''
 
 
-PESQUISA = {
-    "pt": [("Daedalus", "aviação", "jan–jun 2027"), ("Veritas", "ciência", "jul–dez 2027"),
-           ("Horizon", "mobilidade", "jan–jun 2028"), ("Argus", "compras públicas", "jul–dez 2028"),
-           ("Gaia", "cheias", "jan–jun 2029")],
-    "en": [("Daedalus", "aviation", "Jan–Jun 2027"), ("Veritas", "science", "Jul–Dec 2027"),
-           ("Horizon", "mobility", "Jan–Jun 2028"), ("Argus", "public procurement", "Jul–Dec 2028"),
-           ("Gaia", "floods", "Jan–Jun 2029")],
-}
+# um projeto por semestre, a partir de janeiro de 2027: (nome, tema em português, tema em inglês)
+PESQUISA = [
+    ("Daedalus", "aviação", "aviation"),
+    ("Veritas", "ciência", "science"),
+    ("Horizon", "mobilidade", "mobility"),
+    ("Argus", "compras públicas", "procurement"),
+    ("Gaia", "cheias", "floods"),
+    ("Icarus", "aeroportos", "airports"),
+    ("Hermes", "portos", "ports"),
+    ("Metropolis", "ônibus", "buses"),
+    ("Poseidon", "oceano", "ocean"),
+    ("Helios", "energia", "energy"),
+    ("Janus", "recessões", "recessions"),
+    ("Hephaestus", "cristais", "crystals"),
+]
 LEMA = {"pt": "DADOS · NEGÓCIOS · TECNOLOGIA", "en": "DATA · BUSINESS · TECHNOLOGY"}
-ROTULO = {"pt": "Linha do tempo da pesquisa aplicada, 2027 a 2029", "en": "Applied research timeline, 2027 to 2029"}
+ROTULO = {"pt": "Linha do tempo do Project Pantheon, 2027 a 2032", "en": "Project Pantheon timeline, 2027 to 2032"}
+SEMESTRES = {"pt": ("jan–jun", "jul–dez"), "en": ("Jan–Jun", "Jul–Dec")}
 
 
 def linha_pesquisa(c: dict, lingua: str) -> str:
-    x0, passo = 90, 180
-    itens = []
-    for i, (nome, tema, per) in enumerate(PESQUISA[lingua]):
-        x = x0 + i * passo
-        r = 16 + i * 5
-        itens.append(f'''  <circle cx="{x}" cy="112" r="{r}" fill="{c['red']}"/>
-  <text x="{x}" y="{112 + r + 30}" text-anchor="middle" font-family="{FONTE}" font-size="17" font-weight="700" fill="{c['tinta']}">{nome}</text>
-  <text x="{x}" y="{112 + r + 52}" text-anchor="middle" font-family="{FONTE}" font-size="13" fill="{c['muted']}">{tema}</text>
-  <text x="{x}" y="{112 + r + 72}" text-anchor="middle" font-family="{FONTE}" font-size="12" letter-spacing="1.5" fill="{c['red']}">{per.upper()}</text>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="{ROTULO[lingua]}">
-  <rect width="900" height="264" fill="{c['papel']}" rx="4"/>
-  <line x1="40" y1="112" x2="860" y2="112" stroke="{c['sage']}" stroke-width="2"/>
-  <g fill="{c['tinta']}" transform="translate(800 14)">{LUNETA}</g>
+    """Doze projetos em duas fileiras, com círculos que crescem até o último, onde a pessoa da luneta fica."""
+    itens, colunas, x0, passo, ys = [], 6, 92, 143, (64, 282)
+    for i, (nome, pt, en) in enumerate(PESQUISA):
+        x, y, r = x0 + (i % colunas) * passo, ys[i // colunas], 14 + i * 2
+        per = f"{SEMESTRES[lingua][i % 2]} {2027 + i // 2}"
+        itens.append(f'''  <circle cx="{x}" cy="{y}" r="{r}" fill="{c['red']}"/>
+  <text x="{x}" y="{y + r + 27}" text-anchor="middle" font-family="{FONTE}" font-size="17" font-weight="700" fill="{c['tinta']}">{nome}</text>
+  <text x="{x}" y="{y + r + 47}" text-anchor="middle" font-family="{FONTE}" font-size="13" fill="{c['muted']}">{pt if lingua == "pt" else en}</text>
+  <text x="{x}" y="{y + r + 66}" text-anchor="middle" font-family="{FONTE}" font-size="11.5" letter-spacing="1" fill="{c['red']}">{per.upper()}</text>''')
+    xf, rf = x0 + (colunas - 1) * passo, 14 + (len(PESQUISA) - 1) * 2
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 404" width="900" height="404" role="img" aria-label="{ROTULO[lingua]}">
+  <rect width="900" height="404" fill="{c['papel']}" rx="4"/>
+  <path d="M30 {ys[0]}H870M30 {ys[1]}H870" stroke="{c['sage']}" stroke-width="2"/>
+  <g fill="{c['tinta']}" transform="translate({xf - 10} {ys[1] - rf - 63})">{LUNETA}</g>
 {chr(10).join(itens)}
 </svg>
 '''
