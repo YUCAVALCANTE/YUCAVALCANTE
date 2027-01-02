@@ -1,0 +1,41 @@
+# Atualiza, uma vez por dia, o painel de atividade e a cobrinha do perfil.
+# Também pode ser disparado à mão (Actions > Atividade > Run workflow).
+name: Atividade
+
+on:
+  schedule:
+    - cron: "43 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# mesmo grupo do workflow de contribuições, para os dois nunca darem push ao mesmo tempo
+concurrency:
+  group: contribuicoes
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar painel de atividade e cobrinha
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PERFIL_USUARIO: ${{ github.repository_owner }}
+        run: python3 assets/atividade.py
+
+      - name: Salvar se algo mudou
+        run: |
+          git add assets/atividade-*.svg assets/cobra-*.svg
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atividade: atualização automática"
+          git push
