@@ -161,20 +161,42 @@ Quatro linhas abertas desde o primeiro dia: proposta, arquitetura, roadmap e cri
 | [**Bat.a11y**](https://github.com/YUCAVALCANTE/bat-a11y) · [jogar](https://yucavalcante.com/bat-a11y/) | Acessibilidade digital: HTML semântico, contraste, teclado, texto alternativo, formulários, ARIA, legendas, linguagem simples e WCAG 2.2, consertando páginas de verdade no navegador com uma morcega de papel em relevo (Studio Experience, trilha 09 · Produto e design) | Publicado |
 | [**Rat.rl**](https://github.com/YUCAVALCANTE/rat-rl) · [jogar](https://yucavalcante.com/rat-rl/) | Aprendizado por reforço com Python: bandits, Bellman, Monte Carlo, SARSA, Q-learning, DQN, PPO, MCTS, reward hacking e RLHF, treinando agentes na hora num fliperama antigo (trilha 05 · Inteligência artificial) | Publicado |
 
-**Pesquisa aplicada** · cinco projetos maiores, seis meses cada
+**[Project Pantheon](https://yucavalcante.com/?lang=pt#pantheon)** · dezessete projetos de pesquisa aplicada, do espaço à mesa do restaurante. Cada um parte de uma pergunta própria, com o código aberto ou a caminho de abrir. Cinco já saíram do papel:
 
-| Projeto | O que investiga | Período |
+| Projeto | A pergunta | Estado |
 |---|---|---|
-| [**Project Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/) | Propagação de atrasos na aviação: grafos temporais, ML (XGBoost a GNN) e simulação sobre BTS e ANAC | jan–jun 2027 |
-| [**Project Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/) | Como retratações se propagam na literatura científica: grafo de evidências, NLP de citações e RAG verificável | jul–dez 2027 |
-| [**Project Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/) | Rotas a pé adaptadas a cada pessoa: grafo pedonal, barreiras nas calçadas e roteamento multicritério (São Paulo) | jan–jun 2028 |
-| [**Project Argus**](https://github.com/YUCAVALCANTE/project-argus) · [página](https://yucavalcante.com/project-argus/) | Compras públicas (PNCP): resolução de entidades, itens comparáveis e preço de referência com evidência para revisão humana | jul–dez 2028 |
-| [**Project Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/) | Previsão de cheias em bacias brasileiras: topologia fluvial, LSTM/MC-LSTM e previsão probabilística | jan–jun 2029 |
+| [**Asteria**](https://yucavalcante.com/project-asteria/) · [código](https://github.com/YUCAVALCANTE/project-asteria) | Como achar planetas na luz das estrelas? Laboratório com observações reais do Kepler e do TESS, onde você simula um planeta e testa se o detector o encontra | No ar |
+| [**Resonance**](https://yucavalcante.com/project-resonance/) · [código](https://github.com/YUCAVALCANTE/project-resonance) | Quando os bancos dos EUA caem, o que acontece com a bolsa brasileira e o dólar? Nos 37 dias de queda de 5% ou mais, o Ibovespa caiu em 34 | No ar |
+| [**Aurora**](https://yucavalcante.com/project-aurora/) · [noite de hoje](https://yucavalcante.com/project-aurora/hoje/) · [código](https://github.com/YUCAVALCANTE/project-aurora) | O GPS de precisão vai tremer hoje à noite? Rede neural própria para 54 cidades, com 84 acertos em cada 100 noites nunca vistas | No ar, previsão diária |
+| [**Entrelinha**](https://yucavalcante.com/entrelinha/) | O que esta obra de arte conta? Você fotografa o quadro, e cada frase aponta um detalhe, com as fontes | Em teste |
+| [**Respingo**](https://yucavalcante.com/respingo/) | Este vinho combina com o prato e com o tempo? A foto do rótulo é lida no próprio celular, mesmo sem internet | Em teste fechado |
+
+Os outros doze seguem um calendário, um a cada seis meses, de 2027 a 2032:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pesquisa-escuro-pt.svg">
-  <img src="assets/pesquisa-claro-pt.svg" alt="Linha do tempo: Daedalus (jan–jun 2027), Veritas (jul–dez 2027), Horizon (jan–jun 2028), Argus (jul–dez 2028) e Gaia (jan–jun 2029)" width="100%">
+  <img src="assets/pesquisa-claro-pt.svg" alt="Linha do tempo do Pantheon: Daedalus (jan–jun 2027), Veritas (jul–dez 2027), Horizon (jan–jun 2028), Argus (jul–dez 2028), Gaia (jan–jun 2029), Icarus (jul–dez 2029), Hermes (jan–jun 2030), Metropolis (jul–dez 2030), Poseidon (jan–jun 2031), Helios (jul–dez 2031), Janus (jan–jun 2032), Hephaestus (jul–dez 2032)" width="100%">
 </picture>
+
+<details>
+<summary>O que cada um dos doze investiga</summary>
+
+| Projeto | O que investiga | Período |
+|---|---|---|
+| [**Daedalus**](https://github.com/YUCAVALCANTE/project-daedalus) · [página](https://yucavalcante.com/project-daedalus/) | Propagação de atrasos na aviação: grafos temporais, ML (XGBoost a GNN) e simulação sobre BTS e ANAC | jan–jun 2027 |
+| [**Veritas**](https://github.com/YUCAVALCANTE/project-veritas) · [página](https://yucavalcante.com/project-veritas/) | Como retratações se propagam na literatura científica: grafo de evidências, NLP de citações e RAG verificável | jul–dez 2027 |
+| [**Horizon**](https://github.com/YUCAVALCANTE/project-horizon) · [página](https://yucavalcante.com/project-horizon/) | Rotas a pé adaptadas a cada pessoa: grafo pedonal, barreiras nas calçadas e roteamento multicritério (São Paulo) | jan–jun 2028 |
+| [**Argus**](https://github.com/YUCAVALCANTE/project-argus) · [página](https://yucavalcante.com/project-argus/) | Compras públicas (PNCP): resolução de entidades, itens comparáveis e preço de referência com evidência para revisão humana | jul–dez 2028 |
+| [**Gaia**](https://github.com/YUCAVALCANTE/project-gaia) · [página](https://yucavalcante.com/project-gaia/) | Previsão de cheias em bacias brasileiras: topologia fluvial, LSTM/MC-LSTM e previsão probabilística | jan–jun 2029 |
+| [**Icarus**](https://github.com/YUCAVALCANTE/project-icarus) · [página](https://yucavalcante.com/project-icarus/) | Filas, tempo livre e receita em aeroportos: simulação de eventos discretos e regressão quantílica para estimar a espera | jul–dez 2029 |
+| [**Hermes**](https://github.com/YUCAVALCANTE/project-hermes) · [página](https://yucavalcante.com/project-hermes/) | Para onde vai a carga quando um porto perde capacidade: fluxo de custo mínimo e previsão de volume por gradient boosting | jan–jun 2030 |
+| [**Metropolis**](https://github.com/YUCAVALCANTE/project-metropolis) · [página](https://yucavalcante.com/project-metropolis/) | Espera e lotação nos ônibus de São Paulo: grafo por horário, simulação de embarques e modelos de contagem | jul–dez 2030 |
+| [**Poseidon**](https://github.com/YUCAVALCANTE/project-poseidon) · [página](https://yucavalcante.com/project-poseidon/) | Correntes e deriva no mar: Runge–Kutta e conjuntos de trajetórias, medidos contra boias reais | jan–jun 2031 |
+| [**Helios**](https://github.com/YUCAVALCANTE/project-helios) · [página](https://yucavalcante.com/project-helios/) | Sol, vento e o pico da noite no sistema elétrico brasileiro: previsão por quantil e cenários hora a hora | jul–dez 2031 |
+| [**Janus**](https://github.com/YUCAVALCANTE/project-janus) · [página](https://yucavalcante.com/project-janus/) | Recessões com os dados que existiam em cada data, antes das revisões: regressão logística e árvores calibradas | jan–jun 2032 |
+| [**Hephaestus**](https://github.com/YUCAVALCANTE/project-hephaestus) · [página](https://yucavalcante.com/project-hephaestus/) | Rigidez de cristais por direção: simulação atômica e tensor elástico | jul–dez 2032 |
+
+</details>
 
 **[Open Data Engineering Toolkit](https://github.com/YUCAVALCANTE/open-data-engineering-toolkit)** · dez pacotes Python pequenos, um a cada uma ou duas semanas (dez/2026 a abr/2027), cada um com testes e publicação própria no PyPI. O primeiro já saiu: [`ode-alfa`](https://github.com/YUCAVALCANTE/ode-alfa) valida CPF e CNPJ, inclusive o alfanumérico, em lote (CSV e Parquet), com scanner de código e auditoria de migração · [PyPI](https://pypi.org/project/ode-alfa/) v0.3.0. Em alpha: [`deltadiff`](https://github.com/YUCAVALCANTE/deltadiff) compara duas versões de uma base por chave (linhas inseridas, removidas e alteradas) · [PyPI](https://pypi.org/project/deltadiff/) 0.1.0a3.
 
