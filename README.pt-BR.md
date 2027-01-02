@@ -204,11 +204,11 @@ Os outros doze seguem um calendário, um a cada seis meses, de 2027 a 2032:
 
 | Projeto | Tipo | O que resolve | Início |
 |---|---|---|---|
-| **Iris** · `iris-charts` | pacote | Gráficos e tabelas navegáveis por teclado e leitor de tela, com resumo estatístico exato | abr/2027 |
+| **ChartVoice** · `chartvoice` | pacote | Gráficos e tabelas navegáveis por teclado e leitor de tela, com resumo estatístico exato | abr/2027 |
 | **Lucid** · [`lucid-docs`](https://pypi.org/project/lucid-docs/) | pacote | Audita PDFs e DOCX e gera HTML acessível sem perder a origem nem esconder lacunas | alpha 0.1.0a4 no PyPI · dez/2026 |
-| **Clara** · `clara-text` | pacote | Mede a complexidade de textos públicos e confere se a revisão preservou fatos e prazos | mai/2027 |
-| **Veil** · `veil-scan` | pacote | Detecta e reduz a exposição acidental de dados pessoais em arquivos e textos, localmente | mai/2027 |
-| **Sentinel** · `sentinel-recall` | pacote | Cruza produto e lote com recalls e alertas oficiais, indicando a data de atualização | mai/2027 |
+| **TextClaro** · `textclaro` | pacote | Mede a complexidade de textos públicos e confere se a revisão preservou fatos e prazos | mai/2027 |
+| **DadoShield** · `dadoshield` | pacote | Detecta e reduz a exposição acidental de dados pessoais em arquivos e textos, localmente | mai/2027 |
+| **LoteAlert** · `lotealert` | pacote | Cruza produto e lote com recalls e alertas oficiais, indicando a data de atualização | mai/2027 |
 | **Civitas** · `project-civitas` | plataforma | Ajuda cidadãos a localizar direitos e serviços públicos com regras versionadas e revisadas | mai/2027 |
 | **Asclepius** · `project-asclepius` | plataforma | Informação oficial sobre acesso a medicamentos: apresentações, programas e preços | ago/2027 |
 | **Atlas Human** · `project-atlas-human` | plataforma | Caminhos de aprendizagem entre ocupações a partir de competências, com explicações | nov/2027 |
